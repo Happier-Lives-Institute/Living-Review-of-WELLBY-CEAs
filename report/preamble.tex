@@ -1,0 +1,168 @@
+% Packages ---------------------------------------------------------------
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+% ≈ typed straight into the prose, which pdflatex has no glyph for
+\DeclareUnicodeCharacter{2248}{\ensuremath{\approx}}
+% Google Docs' 1 inch default on A4, which is what the published report was set
+% to: 72pt each side, measured off its own PDF.
+\usepackage[a4paper,margin=2.54cm]{geometry}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{multirow}
+\usepackage{colortbl}
+\usepackage[table,dvipsnames]{xcolor}
+\usepackage{float}
+\usepackage{graphicx}
+\usepackage{caption}
+\usepackage{amsmath}
+\usepackage{enumitem}
+\usepackage{tcolorbox}
+\usepackage{titlesec}
+\usepackage{fancyhdr}
+\usepackage{setspace}
+\usepackage{parskip}
+\usepackage{microtype}
+\usepackage[hidelinks]{hyperref}
+% Long reference URLs break anywhere rather than running into the margin
+\usepackage{xurl}
+\urlstyle{same}
+
+% Type --------------------------------------------------------------------
+% EB Garamond, the face the published report was set in.
+%
+% lining and tabular figures rather than the package default of oldstyle and
+% proportional: almost every number here sits in a column that has to align.
+%
+% The maths package is not optional. Without it any maths stays in Computer
+% Modern against a Garamond body.
+\usepackage[lining,tabular]{ebgaramond}
+\usepackage{ebgaramond-maths}
+
+% Google Docs' default line spacing
+\setstretch{1.15}
+
+% Colours ----------------------------------------------------------------
+% The three HLI kit tokens this uses, from the website's Elementor globals:
+% blue for sections and links, dark blue for lower headings, ink for body text.
+% Captions and notes take the body colour.
+
+\definecolor{hliblue}{HTML}{1C5FB8}
+\definecolor{hlidark}{HTML}{11396F}
+\definecolor{hliink}{HTML}{07172C}
+
+% Blue is for the citations, which all point outward. Internal links are the
+% contents page and the cross-references, and colouring those turns most of a
+% page blue for no gain.
+\hypersetup{colorlinks=true, allbordercolors=white,
+            linkcolor=hliink, urlcolor=hliblue, citecolor=hliblue}
+
+% Headings ---------------------------------------------------------------
+
+\titleformat{\section}{\Large\bfseries\color{hliblue}}{}{0pt}{}
+\titleformat{\subsection}{\large\bfseries\color{hlidark}}{}{0pt}{}
+\titleformat{\subsubsection}{\normalsize\bfseries\color{hlidark}}{}{0pt}{}
+\setcounter{secnumdepth}{0}
+
+% Air above a heading, and less below it, so it binds to what it introduces
+\titlespacing*{\section}{0pt}{2.2em}{0.8em}
+\titlespacing*{\subsection}{0pt}{1.6em}{0.5em}
+\titlespacing*{\subsubsection}{0pt}{1.2em}{0.4em}
+
+% Body text, off pure black
+\AtBeginDocument{\color{hliink}}
+
+% Landscape --------------------------------------------------------------
+% A genuinely landscape page rather than a rotated portrait one. Rotating the
+% page instead leaves the header and the page number laid out in portrait, so
+% they come out sideways and against the wrong edge.
+
+\newlength{\portraitwidth}
+\newlength{\portraitheight}
+\newlength{\landscapetextwidth}
+\newlength{\landscapetextheight}
+\setlength{\portraitwidth}{\paperwidth}
+\setlength{\portraitheight}{\paperheight}
+\setlength{\landscapetextwidth}{\dimexpr\portraitheight-5.08cm\relax}
+\setlength{\landscapetextheight}{\dimexpr\portraitwidth-5.08cm\relax}
+
+% \newgeometry refuses paper-size options, so the page itself is resized here
+% and geometry is given the text block explicitly. Setting \textwidth and
+% \textheight by hand instead does not work: the output routine has already
+% taken its values by then, and the footer lands off the foot of the page.
+% The layout size turns too: geometry works out the right margin from it, and
+% against the portrait width it comes out negative. \newgeometry resets
+% \paperwidth to the preamble's, so setting that instead has no effect.
+
+\newenvironment{widelandscape}
+    {\clearpage
+     \pdfpagewidth=\portraitheight
+     \pdfpageheight=\portraitwidth
+     \newgeometry{layoutwidth=\portraitheight, layoutheight=\portraitwidth,
+                  left=2.54cm, top=2.54cm,
+                  textwidth=\landscapetextwidth,
+                  textheight=\landscapetextheight}}
+    {\clearpage
+     \pdfpagewidth=\portraitwidth
+     \pdfpageheight=\portraitheight
+     \restoregeometry}
+
+% Captions ---------------------------------------------------------------
+% Figures and tables are numbered by hand: write_tex_table() writes the number
+% into the caption.
+
+\captionsetup{labelfont=bf, labelsep=colon, justification=raggedright,
+              singlelinecheck=false}
+\captionsetup[figure]{skip=6pt}
+
+% Set a caption that is a literal label rather than a counter
+\newcommand{\fixedcaption}[2]{%
+    \captionsetup{labelformat=empty}%
+    \caption{\textbf{#1:} #2}%
+}
+
+% The leaf ---------------------------------------------------------------
+% HLI reports carry the leaf at the top left of every page, straddling the
+% margin. Measured off the published PDF: left edge 1.78cm from the paper edge
+% against a 2.54cm margin, so 0.76cm of overhang, and about 1cm tall.
+
+\newcommand{\hlileaf}{%
+    \hspace*{-0.76cm}\includegraphics[height=1cm]{report/figures/hli-leaf.png}%
+}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\hlileaf}
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0pt}
+\setlength{\headheight}{1.2cm}
+\setlength{\headsep}{0.5cm}
+
+% \maketitle and each \newpage would otherwise fall back to plain and lose it
+\fancypagestyle{plain}{%
+    \fancyhf{}%
+    \fancyhead[L]{\hlileaf}%
+    \fancyfoot[C]{\thepage}%
+    \renewcommand{\headrulewidth}{0pt}%
+}
+
+% Footnotes -------------------------------------------------------------
+% article sets the mark in a 1.8em box flush right against the text, which
+% reads as a tab before the number and nothing after it. Flush left, one
+% space, then the text.
+
+\makeatletter
+\long\def\@makefntext#1{\noindent\@makefnmark\ #1}
+\makeatother
+
+% The note under a figure
+\newcommand{\fignote}[1]{%
+    \begin{minipage}{\linewidth}\vspace{2pt}\footnotesize\textit{Note.} #1\end{minipage}%
+}
+
+% Boxes ------------------------------------------------------------------
+% A shaded aside.
+
+\newtcolorbox{asidebox}[1][]{
+    colback=hliblue!4, colframe=hliblue!35, boxrule=0.6pt, arc=2pt,
+    left=8pt, right=8pt, top=8pt, bottom=8pt, #1
+}

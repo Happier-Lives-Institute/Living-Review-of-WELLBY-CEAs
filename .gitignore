@@ -5,3 +5,13 @@
 *.dta
 *.do
 ~$*
+Rplots.pdf
+
+# latexmk's working files
+*.aux
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.toc
+*.synctex.gz

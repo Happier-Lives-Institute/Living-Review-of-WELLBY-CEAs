@@ -264,7 +264,7 @@ svg_link_bold_labels(
 #~=======================================================~=
 ## Ratios ----
 #~=======================================================~=
-# data_comparison and cmp() come from graphs.R, which builds them per version.
+# data_comparison and cmp() come from analysis_4_graphs.R, which builds them per version.
 # A category a version does not contain gives no ratio.
 
 ratio_or_na <- function(x, y) {

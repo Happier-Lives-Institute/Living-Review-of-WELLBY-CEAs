@@ -177,6 +177,78 @@ hli_double_save(
   svg_title = title_WBp1k
 )
 
+#~=======================================================~=
+## WBp1k, long form ----
+#~=======================================================~=
+
+# Portrait, for the roll-up banner, whose white card is about 71 x 104 cm. Every
+# version gets the same row height, so only_add_typical_acts fills the card.
+height_long <- 0.8 + 0.39 * nrow(living_review_data)
+
+# How many rows the legend box sits above the bottom one. The box is placed as a
+# fraction of the plot's height and the LMIC/HIC note in rows, so both are set
+# from this to stay together in every version.
+legend_lift_rows <- 3
+
+p_WBp1k_long <- living_review_data %>%
+  ggplot(aes(y = reorder(charity_label_living, WBp1k), x = WBp1k, color = evaluator)) +
+  geom_segment(
+    aes(x = 0, xend = WBp1k, y = charity_label_living, yend = charity_label_living),
+    linewidth = 0.8, show.legend = F
+  ) +
+  geom_point(aes(size = depth_of_analysis_num)) +
+  geom_text(
+    aes(label = WBp1k_label),
+    hjust = -0.35, color = "black", size = 3.6
+  ) +
+  coord_cartesian(xlim = c(0, 120)) +
+  scale_x_continuous(
+    breaks = seq(0, 120, 20),
+    expand = expansion(mult = c(0.02, 0.06))
+  ) +
+  theme_hli_wbg() +
+  ylab("") +
+  xlab("WELLBYs created per $1,000 donated") +
+  evaluator_color_scale +
+  depth_size_scale +
+  annotate(
+    "richtext",
+    x = 63, y = 1.4 + legend_lift_rows,
+    label = income_annotation_label_small,
+    hjust = 0, vjust = 0,
+    size = 3.2,
+    family = "Montserrat HLI",
+    fill = NA,
+    label.color = NA
+  ) +
+  dotplot_legend_theme +
+  theme(
+    # Lower right, under the long bars, with the LMIC/HIC note inside the box
+    legend.position = c(0.97, (0.82 + 0.39 * legend_lift_rows) / height_long),
+    legend.justification = c(1, 0),
+    legend.box.margin = margin(4, 6, 90, 6),
+    axis.text.y = ggtext::element_markdown(size = 11, lineheight = 1.1),
+    axis.text.x = element_text(size = 11),
+    axis.title.x = element_text(size = 12),
+    legend.text = element_text(size = 9.5),
+    legend.title = element_text(size = 10.5)
+  ) +
+  guides(
+    color = guide_legend(override.aes = list(size = 5), order = 1)
+  )
+
+# 525 dpi: about 150 dpi when printed at the card's 71 cm
+hli_double_save(
+  filename_no_end = file.path(graph_dir, "WBp1k_long"),
+  plot = p_WBp1k_long,
+  width = 8,
+  height = height_long,
+  units = "in",
+  dpi = 525,
+  set_svg_same_ratio = TRUE,
+  svg_title = title_WBp1k
+)
+
 #~############################################################################~#
 # CpWB graph ----
 #~############################################################################~#
@@ -219,7 +291,7 @@ p_CpWB <- living_review_data %>%
   )+
   dotplot_legend_theme +
   theme(
-    legend.position = c(0.55, 0.60),  # Move the legend inside the plot area
+    legend.position = c(0.50, 0.60),  # Move the legend inside the plot area
     legend.box.margin = margin(3, 5, 85, 5)
   ) +
   guides(

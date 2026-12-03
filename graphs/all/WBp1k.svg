@@ -1,4 +1,4 @@
-<svg role="img" aria-labelledby="WBp1k-title" xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink' width='100%' viewBox='0 0 720.00 540.00'><title id="WBp1k-title">Dot plot of 30 interventions ranked by WELLBYs created per $1,000 donated. LMIC interventions dominate the top, led by Pure Earth (Ghana) (105.4), Taimaka (66.0), Friendship Bench (48.5), and StrongMinds (40.4). HIC interventions cluster near zero, and the least cost-effective charity in the sample, Football Beyond Borders, produces just 0.12 WELLBYs per $1,000 donated and Guide Dogs UK produces just 0.02 WELLBYs per $1,000.</title>
+<svg role="img" aria-labelledby="WBp1k-title" xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink' width='100%' viewBox='0 0 720.00 558.00'><title id="WBp1k-title">Dot plot of 31 interventions ranked by WELLBYs created per $1,000 donated. LMIC interventions dominate the top, led by Pure Earth (Ghana) (105.4), Kaya Guides (80.8), StrongMinds (69.9), and Taimaka (66.0). HIC interventions cluster near zero, and the least cost-effective charity in the sample, Football Beyond Borders, produces just 0.12 WELLBYs per $1,000 donated and Guide Dogs UK produces just 0.02 WELLBYs per $1,000.</title>
 <g class='svglite'>
 <defs>
   <style type='text/css'>
@@ -20,382 +20,395 @@
 </defs>
 <rect width='100%' height='100%' style='stroke: none; fill: #FFFFFF;'/>
 <defs>
-  <clipPath id='cpMC4wMHw3MjAuMDB8MC4wMHw1NDAuMDA='>
-    <rect x='0.00' y='0.00' width='720.00' height='540.00' />
+  <clipPath id='cpMC4wMHw3MjAuMDB8MC4wMHw1NTguMDA='>
+    <rect x='0.00' y='0.00' width='720.00' height='558.00' />
   </clipPath>
 </defs>
-<g clip-path='url(#cpMC4wMHw3MjAuMDB8MC4wMHw1NDAuMDA=)'>
-<rect x='0.00' y='0.00' width='720.00' height='540.00' style='stroke-width: 1.07; stroke: none; fill: #FFFFFF;' />
+<g clip-path='url(#cpMC4wMHw3MjAuMDB8MC4wMHw1NTguMDA=)'>
+<rect x='0.00' y='0.00' width='720.00' height='558.00' style='stroke-width: 1.07; stroke: none; fill: #FFFFFF;' />
 </g>
 <defs>
-  <clipPath id='cpMzk2Ljk3fDcxMy4wM3w2Ljk3fDUwMi44NA=='>
-    <rect x='396.97' y='6.97' width='316.06' height='495.86' />
+  <clipPath id='cpMzk2Ljk3fDcxMy4wM3w2Ljk3fDUyMC44NA=='>
+    <rect x='396.97' y='6.97' width='316.06' height='513.86' />
   </clipPath>
 </defs>
-<g clip-path='url(#cpMzk2Ljk3fDcxMy4wM3w2Ljk3fDUwMi44NA==)'>
-<rect x='396.97' y='6.97' width='316.06' height='495.86' style='stroke-width: 1.07; stroke: none; fill: #FFFFFF;' />
-<text x='670.41' y='20.21' style='font-size: 9.67px; font-family: "Montserrat", sans-serif;' textLength='26.20px' lengthAdjust='spacingAndGlyphs'> 105.4</text>
-<text x='572.88' y='36.63' style='font-size: 9.67px; font-family: "Montserrat", sans-serif;' textLength='22.75px' lengthAdjust='spacingAndGlyphs'> 66.0</text>
-<text x='530.27' y='69.47' style='font-size: 9.67px; font-family: "Montserrat", sans-serif;' textLength='22.80px' lengthAdjust='spacingAndGlyphs'> 48.5</text>
-<text x='510.69' y='85.89' style='font-size: 9.67px; font-family: "Montserrat", sans-serif;' textLength='23.53px' lengthAdjust='spacingAndGlyphs'> 40.4</text>
-<text x='500.90' y='102.31' style='font-size: 9.67px; font-family: "Montserrat", sans-serif;' textLength='21.80px' lengthAdjust='spacingAndGlyphs'> 36.6</text>
-<text x='491.71' y='118.73' style='font-size: 9.67px; font-family: "Montserrat", sans-serif;' textLength='21.47px' lengthAdjust='spacingAndGlyphs'> 32.9</text>
-<text x='463.36' y='151.57' style='font-size: 9.67px; font-family: "Montserrat", sans-serif;' textLength='19.34px' lengthAdjust='spacingAndGlyphs'> 21.6</text>
-<text x='453.43' y='167.99' style='font-size: 9.67px; font-family: "Montserrat", sans-serif;' textLength='18.84px' lengthAdjust='spacingAndGlyphs'> 17.7</text>
-<text x='440.27' y='200.83' style='font-size: 9.67px; font-family: "Montserrat", sans-serif;' textLength='19.25px' lengthAdjust='spacingAndGlyphs'> 12.2</text>
-<text x='435.47' y='217.25' style='font-size: 9.67px; font-family: "Montserrat", sans-serif;' textLength='20.66px' lengthAdjust='spacingAndGlyphs'> 10.0</text>
-<text x='427.46' y='233.66' style='font-size: 9.67px; font-family: "Montserrat", sans-serif;' textLength='15.55px' lengthAdjust='spacingAndGlyphs'> 7.6</text>
-<text x='425.08' y='250.08' style='font-size: 9.67px; font-family: "Montserrat", sans-serif;' textLength='16.03px' lengthAdjust='spacingAndGlyphs'> 6.5</text>
-<text x='421.50' y='266.50' style='font-size: 9.67px; font-family: "Montserrat", sans-serif;' textLength='17.05px' lengthAdjust='spacingAndGlyphs'> 4.9</text>
-<text x='414.28' y='282.92' style='font-size: 9.67px; font-family: "Montserrat", sans-serif;' textLength='16.47px' lengthAdjust='spacingAndGlyphs'> 2.0</text>
-<text x='410.07' y='299.34' style='font-size: 9.67px; font-family: "Montserrat", sans-serif;' textLength='11.44px' lengthAdjust='spacingAndGlyphs'> 1.1</text>
-<text x='413.52' y='315.76' style='font-size: 9.67px; font-family: "Montserrat", sans-serif;' textLength='22.23px' lengthAdjust='spacingAndGlyphs'> 0.74</text>
-<text x='413.50' y='332.18' style='font-size: 9.67px; font-family: "Montserrat", sans-serif;' textLength='23.06px' lengthAdjust='spacingAndGlyphs'> 0.60</text>
-<text x='412.51' y='348.60' style='font-size: 9.67px; font-family: "Montserrat", sans-serif;' textLength='22.00px' lengthAdjust='spacingAndGlyphs'> 0.37</text>
-<text x='412.56' y='365.02' style='font-size: 9.67px; font-family: "Montserrat", sans-serif;' textLength='22.64px' lengthAdjust='spacingAndGlyphs'> 0.28</text>
-<text x='412.14' y='381.44' style='font-size: 9.67px; font-family: "Montserrat", sans-serif;' textLength='21.97px' lengthAdjust='spacingAndGlyphs'> 0.22</text>
-<text x='411.34' y='397.86' style='font-size: 9.67px; font-family: "Montserrat", sans-serif;' textLength='20.14px' lengthAdjust='spacingAndGlyphs'> 0.19</text>
-<text x='411.33' y='414.28' style='font-size: 9.67px; font-family: "Montserrat", sans-serif;' textLength='20.14px' lengthAdjust='spacingAndGlyphs'> 0.19</text>
-<text x='411.42' y='430.70' style='font-size: 9.67px; font-family: "Montserrat", sans-serif;' textLength='20.42px' lengthAdjust='spacingAndGlyphs'> 0.18</text>
-<text x='411.00' y='447.12' style='font-size: 9.67px; font-family: "Montserrat", sans-serif;' textLength='19.75px' lengthAdjust='spacingAndGlyphs'> 0.12</text>
-<text x='483.27' y='135.15' style='font-size: 9.67px; font-family: "Montserrat", sans-serif;' textLength='22.12px' lengthAdjust='spacingAndGlyphs'> 29.4</text>
-<text x='445.68' y='184.41' style='font-size: 9.67px; font-family: "Montserrat", sans-serif;' textLength='20.19px' lengthAdjust='spacingAndGlyphs'> 14.3</text>
-<text x='412.00' y='463.54' style='font-size: 9.67px; font-family: "Montserrat", sans-serif;' textLength='22.64px' lengthAdjust='spacingAndGlyphs'> 0.05</text>
-<text x='411.90' y='479.96' style='font-size: 9.67px; font-family: "Montserrat", sans-serif;' textLength='22.53px' lengthAdjust='spacingAndGlyphs'> 0.03</text>
-<text x='411.95' y='496.37' style='font-size: 9.67px; font-family: "Montserrat", sans-serif;' textLength='22.67px' lengthAdjust='spacingAndGlyphs'> 0.02</text>
-<text x='532.94' y='53.05' style='font-size: 9.67px; font-family: "Montserrat", sans-serif;' textLength='19.72px' lengthAdjust='spacingAndGlyphs'> 50.1</text>
-<line x1='402.82' y1='16.83' x2='659.93' y2='16.83' style='stroke-width: 2.13; stroke: #2361B7; stroke-linecap: butt;' />
-<line x1='402.82' y1='33.24' x2='563.78' y2='33.24' style='stroke-width: 2.13; stroke: #2361B7; stroke-linecap: butt;' />
-<line x1='402.82' y1='66.08' x2='521.15' y2='66.08' style='stroke-width: 2.13; stroke: #2361B7; stroke-linecap: butt;' />
-<line x1='402.82' y1='82.50' x2='501.27' y2='82.50' style='stroke-width: 2.13; stroke: #2361B7; stroke-linecap: butt;' />
-<line x1='402.82' y1='98.92' x2='492.18' y2='98.92' style='stroke-width: 2.13; stroke: #2361B7; stroke-linecap: butt;' />
-<line x1='402.82' y1='115.34' x2='483.12' y2='115.34' style='stroke-width: 2.13; stroke: #2361B7; stroke-linecap: butt;' />
-<line x1='402.82' y1='148.18' x2='455.62' y2='148.18' style='stroke-width: 2.13; stroke: #2361B7; stroke-linecap: butt;' />
-<line x1='402.82' y1='164.60' x2='445.89' y2='164.60' style='stroke-width: 2.13; stroke: #F4C430; stroke-linecap: butt;' />
-<line x1='402.82' y1='197.44' x2='432.57' y2='197.44' style='stroke-width: 2.13; stroke: #CD5C5C; stroke-linecap: butt;' />
-<line x1='402.82' y1='213.86' x2='427.21' y2='213.86' style='stroke-width: 2.13; stroke: #CD5C5C; stroke-linecap: butt;' />
-<line x1='402.82' y1='230.28' x2='421.24' y2='230.28' style='stroke-width: 2.13; stroke: #2361B7; stroke-linecap: butt;' />
-<line x1='402.82' y1='246.70' x2='418.67' y2='246.70' style='stroke-width: 2.13; stroke: #73937E; stroke-linecap: butt;' />
-<line x1='402.82' y1='263.12' x2='414.68' y2='263.12' style='stroke-width: 2.13; stroke: #F4C430; stroke-linecap: butt;' />
-<line x1='402.82' y1='279.54' x2='407.70' y2='279.54' style='stroke-width: 2.13; stroke: #F4C430; stroke-linecap: butt;' />
-<line x1='402.82' y1='295.95' x2='405.50' y2='295.95' style='stroke-width: 2.13; stroke: #73937E; stroke-linecap: butt;' />
-<line x1='402.82' y1='312.37' x2='404.62' y2='312.37' style='stroke-width: 2.13; stroke: #73937E; stroke-linecap: butt;' />
-<line x1='402.82' y1='328.79' x2='404.28' y2='328.79' style='stroke-width: 2.13; stroke: #73937E; stroke-linecap: butt;' />
-<line x1='402.82' y1='345.21' x2='403.71' y2='345.21' style='stroke-width: 2.13; stroke: #73937E; stroke-linecap: butt;' />
-<line x1='402.82' y1='361.63' x2='403.50' y2='361.63' style='stroke-width: 2.13; stroke: #CD5C5C; stroke-linecap: butt;' />
-<line x1='402.82' y1='378.05' x2='403.36' y2='378.05' style='stroke-width: 2.13; stroke: #73937E; stroke-linecap: butt;' />
-<line x1='402.82' y1='394.47' x2='403.28' y2='394.47' style='stroke-width: 2.13; stroke: #73937E; stroke-linecap: butt;' />
-<line x1='402.82' y1='410.89' x2='403.28' y2='410.89' style='stroke-width: 2.13; stroke: #73937E; stroke-linecap: butt;' />
-<line x1='402.82' y1='427.31' x2='403.26' y2='427.31' style='stroke-width: 2.13; stroke: #73937E; stroke-linecap: butt;' />
-<line x1='402.82' y1='443.73' x2='403.10' y2='443.73' style='stroke-width: 2.13; stroke: #73937E; stroke-linecap: butt;' />
-<line x1='402.82' y1='131.76' x2='474.42' y2='131.76' style='stroke-width: 2.13; stroke: #2361B7; stroke-linecap: butt;' />
-<line x1='402.82' y1='181.02' x2='437.60' y2='181.02' style='stroke-width: 2.13; stroke: #2361B7; stroke-linecap: butt;' />
-<line x1='402.82' y1='460.15' x2='402.94' y2='460.15' style='stroke-width: 2.13; stroke: #2361B7; stroke-linecap: butt;' />
-<line x1='402.82' y1='476.57' x2='402.89' y2='476.57' style='stroke-width: 2.13; stroke: #CD5C5C; stroke-linecap: butt;' />
-<line x1='402.82' y1='492.99' x2='402.88' y2='492.99' style='stroke-width: 2.13; stroke: #2361B7; stroke-linecap: butt;' />
-<line x1='402.82' y1='49.66' x2='525.05' y2='49.66' style='stroke-width: 2.13; stroke: #2361B7; stroke-linecap: butt;' />
-<circle cx='659.93' cy='16.83' r='4.60' style='stroke-width: 0.90; stroke: #2361B7; fill: #2361B7;' />
-<circle cx='563.78' cy='33.24' r='4.60' style='stroke-width: 0.90; stroke: #2361B7; fill: #2361B7;' />
-<circle cx='521.15' cy='66.08' r='6.85' style='stroke-width: 0.90; stroke: #2361B7; fill: #2361B7;' />
-<circle cx='501.27' cy='82.50' r='6.85' style='stroke-width: 0.90; stroke: #2361B7; fill: #2361B7;' />
-<circle cx='492.18' cy='98.92' r='1.52' style='stroke-width: 0.90; stroke: #2361B7; fill: #2361B7;' />
-<circle cx='483.12' cy='115.34' r='4.60' style='stroke-width: 0.90; stroke: #2361B7; fill: #2361B7;' />
-<circle cx='455.62' cy='148.18' r='4.60' style='stroke-width: 0.90; stroke: #2361B7; fill: #2361B7;' />
-<circle cx='445.89' cy='164.60' r='4.60' style='stroke-width: 0.90; stroke: #F4C430; fill: #F4C430;' />
-<circle cx='432.57' cy='197.44' r='4.60' style='stroke-width: 0.90; stroke: #CD5C5C; fill: #CD5C5C;' />
-<circle cx='427.21' cy='213.86' r='1.52' style='stroke-width: 0.90; stroke: #CD5C5C; fill: #CD5C5C;' />
-<circle cx='421.24' cy='230.28' r='6.85' style='stroke-width: 0.90; stroke: #2361B7; fill: #2361B7;' />
-<circle cx='418.67' cy='246.70' r='1.52' style='stroke-width: 0.90; stroke: #73937E; fill: #73937E;' />
-<circle cx='414.68' cy='263.12' r='4.60' style='stroke-width: 0.90; stroke: #F4C430; fill: #F4C430;' />
-<circle cx='407.70' cy='279.54' r='4.60' style='stroke-width: 0.90; stroke: #F4C430; fill: #F4C430;' />
-<circle cx='405.50' cy='295.95' r='1.52' style='stroke-width: 0.90; stroke: #73937E; fill: #73937E;' />
-<circle cx='404.62' cy='312.37' r='4.60' style='stroke-width: 0.90; stroke: #73937E; fill: #73937E;' />
-<circle cx='404.28' cy='328.79' r='4.60' style='stroke-width: 0.90; stroke: #73937E; fill: #73937E;' />
-<circle cx='403.71' cy='345.21' r='4.60' style='stroke-width: 0.90; stroke: #73937E; fill: #73937E;' />
-<circle cx='403.50' cy='361.63' r='1.52' style='stroke-width: 0.90; stroke: #CD5C5C; fill: #CD5C5C;' />
-<circle cx='403.36' cy='378.05' r='4.60' style='stroke-width: 0.90; stroke: #73937E; fill: #73937E;' />
-<circle cx='403.28' cy='394.47' r='4.60' style='stroke-width: 0.90; stroke: #73937E; fill: #73937E;' />
-<circle cx='403.28' cy='410.89' r='4.60' style='stroke-width: 0.90; stroke: #73937E; fill: #73937E;' />
-<circle cx='403.26' cy='427.31' r='4.60' style='stroke-width: 0.90; stroke: #73937E; fill: #73937E;' />
-<circle cx='403.10' cy='443.73' r='4.60' style='stroke-width: 0.90; stroke: #73937E; fill: #73937E;' />
-<circle cx='474.42' cy='131.76' r='1.52' style='stroke-width: 0.90; stroke: #2361B7; fill: #2361B7;' />
-<circle cx='437.60' cy='181.02' r='1.52' style='stroke-width: 0.90; stroke: #2361B7; fill: #2361B7;' />
-<circle cx='402.94' cy='460.15' r='1.52' style='stroke-width: 0.90; stroke: #2361B7; fill: #2361B7;' />
-<circle cx='402.89' cy='476.57' r='1.52' style='stroke-width: 0.90; stroke: #CD5C5C; fill: #CD5C5C;' />
-<circle cx='402.88' cy='492.99' r='1.52' style='stroke-width: 0.90; stroke: #2361B7; fill: #2361B7;' />
-<circle cx='525.05' cy='49.66' r='4.60' style='stroke-width: 0.90; stroke: #2361B7; fill: #2361B7;' />
-<text x='557.62' y='340.92' style='font-size: 7.50px;fill: #E69F00; font-family: "Montserrat", sans-serif;' textLength='24.17px' lengthAdjust='spacingAndGlyphs'>(LMIC)</text>
-<text x='584.32' y='340.92' style='font-size: 9.67px; font-family: "Montserrat", sans-serif;' textLength='41.89px' lengthAdjust='spacingAndGlyphs'>operates</text>
-<text x='628.75' y='340.92' style='font-size: 9.67px; font-family: "Montserrat", sans-serif;' textLength='9.14px' lengthAdjust='spacingAndGlyphs'>in</text>
-<text x='640.42' y='340.92' style='font-size: 9.67px; font-family: "Montserrat", sans-serif;' textLength='20.61px' lengthAdjust='spacingAndGlyphs'>low-</text>
-<text x='663.56' y='340.92' style='font-size: 9.67px; font-family: "Montserrat", sans-serif;' textLength='9.94px' lengthAdjust='spacingAndGlyphs'>or</text>
-<text x='557.62' y='352.49' style='font-size: 9.67px; font-family: "Montserrat", sans-serif;' textLength='74.89px' lengthAdjust='spacingAndGlyphs'>middle-income</text>
-<text x='635.04' y='352.49' style='font-size: 9.67px; font-family: "Montserrat", sans-serif;' textLength='45.33px' lengthAdjust='spacingAndGlyphs'>countries</text>
-<text x='557.62' y='375.62' style='font-size: 7.50px;fill: #0072B2; font-family: "Montserrat", sans-serif;' textLength='18.69px' lengthAdjust='spacingAndGlyphs'>(HIC)</text>
-<text x='578.84' y='375.62' style='font-size: 9.67px; font-family: "Montserrat", sans-serif;' textLength='41.89px' lengthAdjust='spacingAndGlyphs'>operates</text>
-<text x='623.26' y='375.62' style='font-size: 9.67px; font-family: "Montserrat", sans-serif;' textLength='9.14px' lengthAdjust='spacingAndGlyphs'>in</text>
-<text x='557.62' y='387.19' style='font-size: 9.67px; font-family: "Montserrat", sans-serif;' textLength='62.64px' lengthAdjust='spacingAndGlyphs'>high-income</text>
-<text x='622.79' y='387.19' style='font-size: 9.67px; font-family: "Montserrat", sans-serif;' textLength='45.33px' lengthAdjust='spacingAndGlyphs'>countries</text>
+<g clip-path='url(#cpMzk2Ljk3fDcxMy4wM3w2Ljk3fDUyMC44NA==)'>
+<rect x='396.97' y='6.97' width='316.06' height='513.86' style='stroke-width: 1.07; stroke: none; fill: #FFFFFF;' />
+<text x='670.41' y='20.24' style='font-size: 9.67px; font-family: "Montserrat", sans-serif;' textLength='26.20px' lengthAdjust='spacingAndGlyphs'> 105.4</text>
+<text x='609.30' y='36.71' style='font-size: 9.67px; font-family: "Montserrat", sans-serif;' textLength='23.31px' lengthAdjust='spacingAndGlyphs'> 80.8</text>
+<text x='582.19' y='53.18' style='font-size: 9.67px; font-family: "Montserrat", sans-serif;' textLength='22.14px' lengthAdjust='spacingAndGlyphs'> 69.9</text>
+<text x='572.88' y='69.65' style='font-size: 9.67px; font-family: "Montserrat", sans-serif;' textLength='22.75px' lengthAdjust='spacingAndGlyphs'> 66.0</text>
+<text x='500.90' y='102.59' style='font-size: 9.67px; font-family: "Montserrat", sans-serif;' textLength='21.80px' lengthAdjust='spacingAndGlyphs'> 36.6</text>
+<text x='491.71' y='119.06' style='font-size: 9.67px; font-family: "Montserrat", sans-serif;' textLength='21.47px' lengthAdjust='spacingAndGlyphs'> 32.9</text>
+<text x='480.98' y='152.00' style='font-size: 9.67px; font-family: "Montserrat", sans-serif;' textLength='21.81px' lengthAdjust='spacingAndGlyphs'> 28.5</text>
+<text x='463.36' y='168.47' style='font-size: 9.67px; font-family: "Montserrat", sans-serif;' textLength='19.34px' lengthAdjust='spacingAndGlyphs'> 21.6</text>
+<text x='453.43' y='184.94' style='font-size: 9.67px; font-family: "Montserrat", sans-serif;' textLength='18.84px' lengthAdjust='spacingAndGlyphs'> 17.7</text>
+<text x='440.27' y='217.88' style='font-size: 9.67px; font-family: "Montserrat", sans-serif;' textLength='19.25px' lengthAdjust='spacingAndGlyphs'> 12.2</text>
+<text x='435.47' y='234.35' style='font-size: 9.67px; font-family: "Montserrat", sans-serif;' textLength='20.66px' lengthAdjust='spacingAndGlyphs'> 10.0</text>
+<text x='427.46' y='250.82' style='font-size: 9.67px; font-family: "Montserrat", sans-serif;' textLength='15.55px' lengthAdjust='spacingAndGlyphs'> 7.6</text>
+<text x='425.08' y='267.29' style='font-size: 9.67px; font-family: "Montserrat", sans-serif;' textLength='16.03px' lengthAdjust='spacingAndGlyphs'> 6.5</text>
+<text x='421.50' y='283.76' style='font-size: 9.67px; font-family: "Montserrat", sans-serif;' textLength='17.05px' lengthAdjust='spacingAndGlyphs'> 4.9</text>
+<text x='414.28' y='300.23' style='font-size: 9.67px; font-family: "Montserrat", sans-serif;' textLength='16.47px' lengthAdjust='spacingAndGlyphs'> 2.0</text>
+<text x='410.07' y='316.70' style='font-size: 9.67px; font-family: "Montserrat", sans-serif;' textLength='11.44px' lengthAdjust='spacingAndGlyphs'> 1.1</text>
+<text x='413.52' y='333.17' style='font-size: 9.67px; font-family: "Montserrat", sans-serif;' textLength='22.23px' lengthAdjust='spacingAndGlyphs'> 0.74</text>
+<text x='413.50' y='349.64' style='font-size: 9.67px; font-family: "Montserrat", sans-serif;' textLength='23.06px' lengthAdjust='spacingAndGlyphs'> 0.60</text>
+<text x='412.51' y='366.11' style='font-size: 9.67px; font-family: "Montserrat", sans-serif;' textLength='22.00px' lengthAdjust='spacingAndGlyphs'> 0.37</text>
+<text x='412.56' y='382.58' style='font-size: 9.67px; font-family: "Montserrat", sans-serif;' textLength='22.64px' lengthAdjust='spacingAndGlyphs'> 0.28</text>
+<text x='412.14' y='399.05' style='font-size: 9.67px; font-family: "Montserrat", sans-serif;' textLength='21.97px' lengthAdjust='spacingAndGlyphs'> 0.22</text>
+<text x='411.34' y='415.52' style='font-size: 9.67px; font-family: "Montserrat", sans-serif;' textLength='20.14px' lengthAdjust='spacingAndGlyphs'> 0.19</text>
+<text x='411.33' y='431.99' style='font-size: 9.67px; font-family: "Montserrat", sans-serif;' textLength='20.14px' lengthAdjust='spacingAndGlyphs'> 0.19</text>
+<text x='411.42' y='448.46' style='font-size: 9.67px; font-family: "Montserrat", sans-serif;' textLength='20.42px' lengthAdjust='spacingAndGlyphs'> 0.18</text>
+<text x='411.00' y='464.93' style='font-size: 9.67px; font-family: "Montserrat", sans-serif;' textLength='19.75px' lengthAdjust='spacingAndGlyphs'> 0.12</text>
+<text x='483.27' y='135.53' style='font-size: 9.67px; font-family: "Montserrat", sans-serif;' textLength='22.12px' lengthAdjust='spacingAndGlyphs'> 29.4</text>
+<text x='445.68' y='201.41' style='font-size: 9.67px; font-family: "Montserrat", sans-serif;' textLength='20.19px' lengthAdjust='spacingAndGlyphs'> 14.3</text>
+<text x='412.00' y='481.40' style='font-size: 9.67px; font-family: "Montserrat", sans-serif;' textLength='22.64px' lengthAdjust='spacingAndGlyphs'> 0.05</text>
+<text x='411.90' y='497.87' style='font-size: 9.67px; font-family: "Montserrat", sans-serif;' textLength='22.53px' lengthAdjust='spacingAndGlyphs'> 0.03</text>
+<text x='411.95' y='514.34' style='font-size: 9.67px; font-family: "Montserrat", sans-serif;' textLength='22.67px' lengthAdjust='spacingAndGlyphs'> 0.02</text>
+<text x='532.94' y='86.12' style='font-size: 9.67px; font-family: "Montserrat", sans-serif;' textLength='19.72px' lengthAdjust='spacingAndGlyphs'> 50.1</text>
+<line x1='402.82' y1='16.86' x2='659.93' y2='16.86' style='stroke-width: 2.13; stroke: #2361B7; stroke-linecap: butt;' />
+<line x1='402.82' y1='33.33' x2='599.98' y2='33.33' style='stroke-width: 2.13; stroke: #2361B7; stroke-linecap: butt;' />
+<line x1='402.82' y1='49.80' x2='573.33' y2='49.80' style='stroke-width: 2.13; stroke: #2361B7; stroke-linecap: butt;' />
+<line x1='402.82' y1='66.27' x2='563.78' y2='66.27' style='stroke-width: 2.13; stroke: #2361B7; stroke-linecap: butt;' />
+<line x1='402.82' y1='99.21' x2='492.18' y2='99.21' style='stroke-width: 2.13; stroke: #2361B7; stroke-linecap: butt;' />
+<line x1='402.82' y1='115.68' x2='483.12' y2='115.68' style='stroke-width: 2.13; stroke: #2361B7; stroke-linecap: butt;' />
+<line x1='402.82' y1='148.62' x2='472.25' y2='148.62' style='stroke-width: 2.13; stroke: #2361B7; stroke-linecap: butt;' />
+<line x1='402.82' y1='165.09' x2='455.62' y2='165.09' style='stroke-width: 2.13; stroke: #2361B7; stroke-linecap: butt;' />
+<line x1='402.82' y1='181.56' x2='445.89' y2='181.56' style='stroke-width: 2.13; stroke: #F4C430; stroke-linecap: butt;' />
+<line x1='402.82' y1='214.50' x2='432.57' y2='214.50' style='stroke-width: 2.13; stroke: #CD5C5C; stroke-linecap: butt;' />
+<line x1='402.82' y1='230.97' x2='427.21' y2='230.97' style='stroke-width: 2.13; stroke: #CD5C5C; stroke-linecap: butt;' />
+<line x1='402.82' y1='247.44' x2='421.24' y2='247.44' style='stroke-width: 2.13; stroke: #2361B7; stroke-linecap: butt;' />
+<line x1='402.82' y1='263.91' x2='418.67' y2='263.91' style='stroke-width: 2.13; stroke: #73937E; stroke-linecap: butt;' />
+<line x1='402.82' y1='280.38' x2='414.68' y2='280.38' style='stroke-width: 2.13; stroke: #F4C430; stroke-linecap: butt;' />
+<line x1='402.82' y1='296.85' x2='407.70' y2='296.85' style='stroke-width: 2.13; stroke: #F4C430; stroke-linecap: butt;' />
+<line x1='402.82' y1='313.32' x2='405.50' y2='313.32' style='stroke-width: 2.13; stroke: #73937E; stroke-linecap: butt;' />
+<line x1='402.82' y1='329.79' x2='404.62' y2='329.79' style='stroke-width: 2.13; stroke: #73937E; stroke-linecap: butt;' />
+<line x1='402.82' y1='346.26' x2='404.28' y2='346.26' style='stroke-width: 2.13; stroke: #73937E; stroke-linecap: butt;' />
+<line x1='402.82' y1='362.73' x2='403.71' y2='362.73' style='stroke-width: 2.13; stroke: #73937E; stroke-linecap: butt;' />
+<line x1='402.82' y1='379.20' x2='403.50' y2='379.20' style='stroke-width: 2.13; stroke: #CD5C5C; stroke-linecap: butt;' />
+<line x1='402.82' y1='395.67' x2='403.36' y2='395.67' style='stroke-width: 2.13; stroke: #73937E; stroke-linecap: butt;' />
+<line x1='402.82' y1='412.14' x2='403.28' y2='412.14' style='stroke-width: 2.13; stroke: #73937E; stroke-linecap: butt;' />
+<line x1='402.82' y1='428.61' x2='403.28' y2='428.61' style='stroke-width: 2.13; stroke: #73937E; stroke-linecap: butt;' />
+<line x1='402.82' y1='445.08' x2='403.26' y2='445.08' style='stroke-width: 2.13; stroke: #73937E; stroke-linecap: butt;' />
+<line x1='402.82' y1='461.55' x2='403.10' y2='461.55' style='stroke-width: 2.13; stroke: #73937E; stroke-linecap: butt;' />
+<line x1='402.82' y1='132.15' x2='474.42' y2='132.15' style='stroke-width: 2.13; stroke: #2361B7; stroke-linecap: butt;' />
+<line x1='402.82' y1='198.03' x2='437.60' y2='198.03' style='stroke-width: 2.13; stroke: #2361B7; stroke-linecap: butt;' />
+<line x1='402.82' y1='478.02' x2='402.94' y2='478.02' style='stroke-width: 2.13; stroke: #2361B7; stroke-linecap: butt;' />
+<line x1='402.82' y1='494.49' x2='402.89' y2='494.49' style='stroke-width: 2.13; stroke: #CD5C5C; stroke-linecap: butt;' />
+<line x1='402.82' y1='510.96' x2='402.88' y2='510.96' style='stroke-width: 2.13; stroke: #2361B7; stroke-linecap: butt;' />
+<line x1='402.82' y1='82.74' x2='525.05' y2='82.74' style='stroke-width: 2.13; stroke: #2361B7; stroke-linecap: butt;' />
+<circle cx='659.93' cy='16.86' r='4.60' style='stroke-width: 0.90; stroke: #2361B7; fill: #2361B7;' />
+<circle cx='599.98' cy='33.33' r='4.60' style='stroke-width: 0.90; stroke: #2361B7; fill: #2361B7;' />
+<circle cx='573.33' cy='49.80' r='6.85' style='stroke-width: 0.90; stroke: #2361B7; fill: #2361B7;' />
+<circle cx='563.78' cy='66.27' r='4.60' style='stroke-width: 0.90; stroke: #2361B7; fill: #2361B7;' />
+<circle cx='492.18' cy='99.21' r='1.52' style='stroke-width: 0.90; stroke: #2361B7; fill: #2361B7;' />
+<circle cx='483.12' cy='115.68' r='4.60' style='stroke-width: 0.90; stroke: #2361B7; fill: #2361B7;' />
+<circle cx='472.25' cy='148.62' r='6.85' style='stroke-width: 0.90; stroke: #2361B7; fill: #2361B7;' />
+<circle cx='455.62' cy='165.09' r='4.60' style='stroke-width: 0.90; stroke: #2361B7; fill: #2361B7;' />
+<circle cx='445.89' cy='181.56' r='4.60' style='stroke-width: 0.90; stroke: #F4C430; fill: #F4C430;' />
+<circle cx='432.57' cy='214.50' r='4.60' style='stroke-width: 0.90; stroke: #CD5C5C; fill: #CD5C5C;' />
+<circle cx='427.21' cy='230.97' r='1.52' style='stroke-width: 0.90; stroke: #CD5C5C; fill: #CD5C5C;' />
+<circle cx='421.24' cy='247.44' r='6.85' style='stroke-width: 0.90; stroke: #2361B7; fill: #2361B7;' />
+<circle cx='418.67' cy='263.91' r='1.52' style='stroke-width: 0.90; stroke: #73937E; fill: #73937E;' />
+<circle cx='414.68' cy='280.38' r='4.60' style='stroke-width: 0.90; stroke: #F4C430; fill: #F4C430;' />
+<circle cx='407.70' cy='296.85' r='4.60' style='stroke-width: 0.90; stroke: #F4C430; fill: #F4C430;' />
+<circle cx='405.50' cy='313.32' r='1.52' style='stroke-width: 0.90; stroke: #73937E; fill: #73937E;' />
+<circle cx='404.62' cy='329.79' r='4.60' style='stroke-width: 0.90; stroke: #73937E; fill: #73937E;' />
+<circle cx='404.28' cy='346.26' r='4.60' style='stroke-width: 0.90; stroke: #73937E; fill: #73937E;' />
+<circle cx='403.71' cy='362.73' r='4.60' style='stroke-width: 0.90; stroke: #73937E; fill: #73937E;' />
+<circle cx='403.50' cy='379.20' r='1.52' style='stroke-width: 0.90; stroke: #CD5C5C; fill: #CD5C5C;' />
+<circle cx='403.36' cy='395.67' r='4.60' style='stroke-width: 0.90; stroke: #73937E; fill: #73937E;' />
+<circle cx='403.28' cy='412.14' r='4.60' style='stroke-width: 0.90; stroke: #73937E; fill: #73937E;' />
+<circle cx='403.28' cy='428.61' r='4.60' style='stroke-width: 0.90; stroke: #73937E; fill: #73937E;' />
+<circle cx='403.26' cy='445.08' r='4.60' style='stroke-width: 0.90; stroke: #73937E; fill: #73937E;' />
+<circle cx='403.10' cy='461.55' r='4.60' style='stroke-width: 0.90; stroke: #73937E; fill: #73937E;' />
+<circle cx='474.42' cy='132.15' r='1.52' style='stroke-width: 0.90; stroke: #2361B7; fill: #2361B7;' />
+<circle cx='437.60' cy='198.03' r='1.52' style='stroke-width: 0.90; stroke: #2361B7; fill: #2361B7;' />
+<circle cx='402.94' cy='478.02' r='1.52' style='stroke-width: 0.90; stroke: #2361B7; fill: #2361B7;' />
+<circle cx='402.89' cy='494.49' r='1.52' style='stroke-width: 0.90; stroke: #CD5C5C; fill: #CD5C5C;' />
+<circle cx='402.88' cy='510.96' r='1.52' style='stroke-width: 0.90; stroke: #2361B7; fill: #2361B7;' />
+<circle cx='525.05' cy='82.74' r='4.60' style='stroke-width: 0.90; stroke: #2361B7; fill: #2361B7;' />
+<text x='557.62' y='342.02' style='font-size: 7.50px;fill: #E69F00; font-family: "Montserrat", sans-serif;' textLength='24.17px' lengthAdjust='spacingAndGlyphs'>(LMIC)</text>
+<text x='584.32' y='342.02' style='font-size: 9.67px; font-family: "Montserrat", sans-serif;' textLength='41.89px' lengthAdjust='spacingAndGlyphs'>operates</text>
+<text x='628.75' y='342.02' style='font-size: 9.67px; font-family: "Montserrat", sans-serif;' textLength='9.14px' lengthAdjust='spacingAndGlyphs'>in</text>
+<text x='640.42' y='342.02' style='font-size: 9.67px; font-family: "Montserrat", sans-serif;' textLength='20.61px' lengthAdjust='spacingAndGlyphs'>low-</text>
+<text x='663.56' y='342.02' style='font-size: 9.67px; font-family: "Montserrat", sans-serif;' textLength='9.94px' lengthAdjust='spacingAndGlyphs'>or</text>
+<text x='557.62' y='353.58' style='font-size: 9.67px; font-family: "Montserrat", sans-serif;' textLength='74.89px' lengthAdjust='spacingAndGlyphs'>middle-income</text>
+<text x='635.04' y='353.58' style='font-size: 9.67px; font-family: "Montserrat", sans-serif;' textLength='45.33px' lengthAdjust='spacingAndGlyphs'>countries</text>
+<text x='557.62' y='376.71' style='font-size: 7.50px;fill: #0072B2; font-family: "Montserrat", sans-serif;' textLength='18.69px' lengthAdjust='spacingAndGlyphs'>(HIC)</text>
+<text x='578.84' y='376.71' style='font-size: 9.67px; font-family: "Montserrat", sans-serif;' textLength='41.89px' lengthAdjust='spacingAndGlyphs'>operates</text>
+<text x='623.26' y='376.71' style='font-size: 9.67px; font-family: "Montserrat", sans-serif;' textLength='9.14px' lengthAdjust='spacingAndGlyphs'>in</text>
+<text x='557.62' y='388.28' style='font-size: 9.67px; font-family: "Montserrat", sans-serif;' textLength='62.64px' lengthAdjust='spacingAndGlyphs'>high-income</text>
+<text x='622.79' y='388.28' style='font-size: 9.67px; font-family: "Montserrat", sans-serif;' textLength='45.33px' lengthAdjust='spacingAndGlyphs'>countries</text>
 </g>
-<g clip-path='url(#cpMC4wMHw3MjAuMDB8MC4wMHw1NDAuMDA=)'>
-<polyline points='396.97,502.84 396.97,6.97 ' style='stroke-width: 1.07; stroke-linecap: square;' />
-<text x='161.91' y='495.60' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='32.36px' lengthAdjust='spacingAndGlyphs'>Guide</text>
-<text x='197.24' y='495.60' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='28.47px' lengthAdjust='spacingAndGlyphs'>Dogs</text>
-<text x='228.68' y='495.60' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='16.05px' lengthAdjust='spacingAndGlyphs'>UK</text>
-<text x='250.23' y='495.60' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='28.19px' lengthAdjust='spacingAndGlyphs'>[Guide</text>
-<text x='280.65' y='495.60' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='21.06px' lengthAdjust='spacingAndGlyphs'>dogs</text>
-<text x='303.94' y='495.60' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='11.53px' lengthAdjust='spacingAndGlyphs'>for</text>
-<text x='317.71' y='495.60' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='14.34px' lengthAdjust='spacingAndGlyphs'>the</text>
-<text x='334.29' y='495.60' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='24.55px' lengthAdjust='spacingAndGlyphs'>blind]</text>
-<text x='364.33' y='495.60' style='font-size: 10.50px;fill: #0072B2; font-family: "Montserrat", sans-serif;' textLength='26.16px' lengthAdjust='spacingAndGlyphs'>(HIC)</text>
-<text x='70.43' y='479.18' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='70.94px' lengthAdjust='spacingAndGlyphs'>Hypothetical</text>
-<text x='144.33' y='479.18' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='52.80px' lengthAdjust='spacingAndGlyphs'>homeless</text>
-<text x='200.10' y='479.18' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='38.27px' lengthAdjust='spacingAndGlyphs'>charity</text>
-<text x='241.33' y='479.18' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='13.70px' lengthAdjust='spacingAndGlyphs'>(2)</text>
-<text x='260.54' y='479.18' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='38.66px' lengthAdjust='spacingAndGlyphs'>[Housing</text>
-<text x='301.43' y='479.18' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='11.53px' lengthAdjust='spacingAndGlyphs'>for</text>
-<text x='315.19' y='479.18' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='43.64px' lengthAdjust='spacingAndGlyphs'>homeless]</text>
-<text x='364.33' y='479.18' style='font-size: 10.50px;fill: #0072B2; font-family: "Montserrat", sans-serif;' textLength='26.16px' lengthAdjust='spacingAndGlyphs'>(HIC)</text>
-<text x='48.33' y='462.77' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='70.94px' lengthAdjust='spacingAndGlyphs'>Hypothetical</text>
-<text x='122.24' y='462.77' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='52.80px' lengthAdjust='spacingAndGlyphs'>homeless</text>
-<text x='178.01' y='462.77' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='38.27px' lengthAdjust='spacingAndGlyphs'>charity</text>
-<text x='219.24' y='462.77' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='11.73px' lengthAdjust='spacingAndGlyphs'>(1)</text>
-<text x='236.48' y='462.77' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='23.66px' lengthAdjust='spacingAndGlyphs'>[Cash</text>
-<text x='262.37' y='462.77' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='36.83px' lengthAdjust='spacingAndGlyphs'>transfers</text>
-<text x='301.43' y='462.77' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='11.53px' lengthAdjust='spacingAndGlyphs'>for</text>
-<text x='315.19' y='462.77' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='43.64px' lengthAdjust='spacingAndGlyphs'>homeless]</text>
-<text x='364.33' y='462.77' style='font-size: 10.50px;fill: #0072B2; font-family: "Montserrat", sans-serif;' textLength='26.16px' lengthAdjust='spacingAndGlyphs'>(HIC)</text>
-<text x='56.73' y='446.35' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='44.83px' lengthAdjust='spacingAndGlyphs'>Football</text>
-<text x='104.52' y='446.35' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='42.11px' lengthAdjust='spacingAndGlyphs'>Beyond</text>
-<text x='149.60' y='446.35' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='43.34px' lengthAdjust='spacingAndGlyphs'>Borders</text>
-<text x='198.44' y='446.35' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='49.34px' lengthAdjust='spacingAndGlyphs'>[Mentoring,</text>
-<text x='250.02' y='446.35' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='51.00px' lengthAdjust='spacingAndGlyphs'>counselling,</text>
-<text x='303.26' y='446.35' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='16.53px' lengthAdjust='spacingAndGlyphs'>and</text>
-<text x='322.02' y='446.35' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='36.81px' lengthAdjust='spacingAndGlyphs'>exercise]</text>
-<text x='364.33' y='446.35' style='font-size: 10.50px;fill: #0072B2; font-family: "Montserrat", sans-serif;' textLength='26.16px' lengthAdjust='spacingAndGlyphs'>(HIC)</text>
-<text x='29.73' y='429.93' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='46.02px' lengthAdjust='spacingAndGlyphs'>Walking</text>
-<text x='78.71' y='429.93' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='24.81px' lengthAdjust='spacingAndGlyphs'>with</text>
-<text x='106.49' y='429.93' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='18.48px' lengthAdjust='spacingAndGlyphs'>the</text>
-<text x='127.94' y='429.93' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='54.19px' lengthAdjust='spacingAndGlyphs'>Wounded</text>
-<text x='185.10' y='429.93' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='70.97px' lengthAdjust='spacingAndGlyphs'>Employment</text>
-<text x='261.57' y='429.93' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='58.62px' lengthAdjust='spacingAndGlyphs'>[Employment</text>
-<text x='322.43' y='429.93' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='36.41px' lengthAdjust='spacingAndGlyphs'>support]</text>
-<text x='364.33' y='429.93' style='font-size: 10.50px;fill: #0072B2; font-family: "Montserrat", sans-serif;' textLength='26.16px' lengthAdjust='spacingAndGlyphs'>(HIC)</text>
-<text x='210.41' y='413.51' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='19.28px' lengthAdjust='spacingAndGlyphs'>Get</text>
-<text x='232.66' y='413.51' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='20.64px' lengthAdjust='spacingAndGlyphs'>Out</text>
-<text x='256.27' y='413.51' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='19.28px' lengthAdjust='spacingAndGlyphs'>Get</text>
-<text x='278.52' y='413.51' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='34.75px' lengthAdjust='spacingAndGlyphs'>Active</text>
-<text x='318.77' y='413.51' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='40.06px' lengthAdjust='spacingAndGlyphs'>[Exercise]</text>
-<text x='364.33' y='413.51' style='font-size: 10.50px;fill: #0072B2; font-family: "Montserrat", sans-serif;' textLength='26.16px' lengthAdjust='spacingAndGlyphs'>(HIC)</text>
-<text x='199.94' y='397.09' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='38.39px' lengthAdjust='spacingAndGlyphs'>Free2B</text>
-<text x='243.83' y='397.09' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='37.36px' lengthAdjust='spacingAndGlyphs'>[LGBTQ+</text>
-<text x='283.43' y='397.09' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='24.73px' lengthAdjust='spacingAndGlyphs'>youth</text>
-<text x='310.40' y='397.09' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='48.44px' lengthAdjust='spacingAndGlyphs'>mentoring]</text>
-<text x='364.33' y='397.09' style='font-size: 10.50px;fill: #0072B2; font-family: "Montserrat", sans-serif;' textLength='26.16px' lengthAdjust='spacingAndGlyphs'>(HIC)</text>
-<text x='151.29' y='380.67' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='20.41px' lengthAdjust='spacingAndGlyphs'>The</text>
-<text x='174.66' y='380.67' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='30.77px' lengthAdjust='spacingAndGlyphs'>Wave</text>
-<text x='208.40' y='380.67' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='39.58px' lengthAdjust='spacingAndGlyphs'>Project</text>
-<text x='253.48' y='380.67' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='47.55px' lengthAdjust='spacingAndGlyphs'>[Mentoring</text>
-<text x='303.26' y='380.67' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='16.53px' lengthAdjust='spacingAndGlyphs'>and</text>
-<text x='322.02' y='380.67' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='36.81px' lengthAdjust='spacingAndGlyphs'>exercise]</text>
-<text x='364.33' y='380.67' style='font-size: 10.50px;fill: #0072B2; font-family: "Montserrat", sans-serif;' textLength='26.16px' lengthAdjust='spacingAndGlyphs'>(HIC)</text>
-<text x='72.33' y='364.25' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='63.64px' lengthAdjust='spacingAndGlyphs'>Restoration</text>
-<text x='138.94' y='364.25' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='31.00px' lengthAdjust='spacingAndGlyphs'>Trust:</text>
-<text x='172.91' y='364.25' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='40.45px' lengthAdjust='spacingAndGlyphs'>Human</text>
-<text x='216.33' y='364.25' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='36.38px' lengthAdjust='spacingAndGlyphs'>Henge</text>
-<text x='258.21' y='364.25' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='32.47px' lengthAdjust='spacingAndGlyphs'>[Mental</text>
-<text x='292.91' y='364.25' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='27.28px' lengthAdjust='spacingAndGlyphs'>health</text>
-<text x='322.43' y='364.25' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='36.41px' lengthAdjust='spacingAndGlyphs'>support]</text>
-<text x='364.33' y='364.25' style='font-size: 10.50px;fill: #0072B2; font-family: "Montserrat", sans-serif;' textLength='26.16px' lengthAdjust='spacingAndGlyphs'>(HIC)</text>
-<text x='46.46' y='347.83' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='41.59px' lengthAdjust='spacingAndGlyphs'>Factory</text>
-<text x='91.02' y='347.83' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='71.41px' lengthAdjust='spacingAndGlyphs'>International</text>
-<text x='165.40' y='347.83' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='42.64px' lengthAdjust='spacingAndGlyphs'>Schools</text>
-<text x='211.01' y='347.83' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='65.55px' lengthAdjust='spacingAndGlyphs'>Programme</text>
-<text x='282.05' y='347.83' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='15.78px' lengthAdjust='spacingAndGlyphs'>[Art</text>
-<text x='300.07' y='347.83' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='58.77px' lengthAdjust='spacingAndGlyphs'>engagement]</text>
-<text x='364.33' y='347.83' style='font-size: 10.50px;fill: #0072B2; font-family: "Montserrat", sans-serif;' textLength='26.16px' lengthAdjust='spacingAndGlyphs'>(HIC)</text>
-<text x='38.62' y='331.41' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='46.02px' lengthAdjust='spacingAndGlyphs'>Walking</text>
-<text x='87.60' y='331.41' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='24.81px' lengthAdjust='spacingAndGlyphs'>with</text>
-<text x='115.38' y='331.41' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='18.48px' lengthAdjust='spacingAndGlyphs'>the</text>
-<text x='136.83' y='331.41' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='54.19px' lengthAdjust='spacingAndGlyphs'>Wounded</text>
-<text x='193.99' y='331.41' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='28.75px' lengthAdjust='spacingAndGlyphs'>Head</text>
-<text x='225.71' y='331.41' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='27.00px' lengthAdjust='spacingAndGlyphs'>Start</text>
-<text x='258.21' y='331.41' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='32.47px' lengthAdjust='spacingAndGlyphs'>[Mental</text>
-<text x='292.91' y='331.41' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='27.28px' lengthAdjust='spacingAndGlyphs'>health</text>
-<text x='322.43' y='331.41' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='36.41px' lengthAdjust='spacingAndGlyphs'>support]</text>
-<text x='364.33' y='331.41' style='font-size: 10.50px;fill: #0072B2; font-family: "Montserrat", sans-serif;' textLength='26.16px' lengthAdjust='spacingAndGlyphs'>(HIC)</text>
-<text x='163.37' y='314.99' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='41.38px' lengthAdjust='spacingAndGlyphs'>Power2</text>
-<text x='207.71' y='314.99' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='66.91px' lengthAdjust='spacingAndGlyphs'>Rediscovery</text>
-<text x='280.12' y='314.99' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='28.05px' lengthAdjust='spacingAndGlyphs'>[Youth</text>
-<text x='310.40' y='314.99' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='48.44px' lengthAdjust='spacingAndGlyphs'>mentoring]</text>
-<text x='364.33' y='314.99' style='font-size: 10.50px;fill: #0072B2; font-family: "Montserrat", sans-serif;' textLength='26.16px' lengthAdjust='spacingAndGlyphs'>(HIC)</text>
-<text x='174.21' y='298.57' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='23.80px' lengthAdjust='spacingAndGlyphs'>Safe</text>
-<text x='200.98' y='298.57' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='58.05px' lengthAdjust='spacingAndGlyphs'>Soulmates</text>
-<text x='264.52' y='298.57' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='53.70px' lengthAdjust='spacingAndGlyphs'>[Community</text>
-<text x='320.46' y='298.57' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='38.38px' lengthAdjust='spacingAndGlyphs'>building]</text>
-<text x='364.33' y='298.57' style='font-size: 10.50px;fill: #0072B2; font-family: "Montserrat", sans-serif;' textLength='26.16px' lengthAdjust='spacingAndGlyphs'>(HIC)</text>
-<text x='117.91' y='282.15' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='41.86px' lengthAdjust='spacingAndGlyphs'>London</text>
-<text x='162.74' y='282.15' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='32.38px' lengthAdjust='spacingAndGlyphs'>Youth</text>
-<text x='198.08' y='282.15' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='50.22px' lengthAdjust='spacingAndGlyphs'>Rowing’s</text>
-<text x='251.27' y='282.15' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='34.75px' lengthAdjust='spacingAndGlyphs'>Active</text>
-<text x='288.99' y='282.15' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='24.28px' lengthAdjust='spacingAndGlyphs'>Row</text>
-<text x='318.77' y='282.15' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='40.06px' lengthAdjust='spacingAndGlyphs'>[Exercise]</text>
-<text x='364.33' y='282.15' style='font-size: 10.50px;fill: #0072B2; font-family: "Montserrat", sans-serif;' textLength='26.16px' lengthAdjust='spacingAndGlyphs'>(HIC)</text>
-<text x='204.38' y='265.73' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='44.39px' lengthAdjust='spacingAndGlyphs'>Parkrun</text>
-<text x='254.27' y='265.73' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='37.36px' lengthAdjust='spacingAndGlyphs'>[Exercise</text>
-<text x='293.87' y='265.73' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='5.69px' lengthAdjust='spacingAndGlyphs'>&amp;</text>
-<text x='301.79' y='265.73' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='57.05px' lengthAdjust='spacingAndGlyphs'>volunteering]</text>
-<text x='364.33' y='265.73' style='font-size: 10.50px;fill: #0072B2; font-family: "Montserrat", sans-serif;' textLength='26.16px' lengthAdjust='spacingAndGlyphs'>(HIC)</text>
-<text x='159.44' y='249.31' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='48.72px' lengthAdjust='spacingAndGlyphs'>Mandem</text>
-<text x='211.13' y='249.31' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='47.89px' lengthAdjust='spacingAndGlyphs'>Meetups</text>
-<text x='264.52' y='249.31' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='53.70px' lengthAdjust='spacingAndGlyphs'>[Community</text>
-<text x='320.46' y='249.31' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='38.38px' lengthAdjust='spacingAndGlyphs'>building]</text>
-<text x='364.33' y='249.31' style='font-size: 10.50px;fill: #0072B2; font-family: "Montserrat", sans-serif;' textLength='26.16px' lengthAdjust='spacingAndGlyphs'>(HIC)</text>
-<text x='213.05' y='232.89' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='67.17px' lengthAdjust='spacingAndGlyphs'>GiveDirectly</text>
-<text x='285.73' y='232.89' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='23.66px' lengthAdjust='spacingAndGlyphs'>[Cash</text>
-<text x='311.62' y='232.89' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='39.53px' lengthAdjust='spacingAndGlyphs'>transfers]</text>
-<text x='356.65' y='232.89' style='font-size: 10.50px;fill: #E69F00; font-family: "Montserrat", sans-serif;' textLength='33.84px' lengthAdjust='spacingAndGlyphs'>(LMIC)</text>
-<text x='153.07' y='216.48' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='36.12px' lengthAdjust='spacingAndGlyphs'>Action</text>
-<text x='192.16' y='216.48' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='15.39px' lengthAdjust='spacingAndGlyphs'>for</text>
-<text x='210.52' y='216.48' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='57.70px' lengthAdjust='spacingAndGlyphs'>Happiness</text>
-<text x='273.73' y='216.48' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='47.61px' lengthAdjust='spacingAndGlyphs'>[Happiness</text>
-<text x='323.57' y='216.48' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='35.27px' lengthAdjust='spacingAndGlyphs'>courses]</text>
-<text x='364.33' y='216.48' style='font-size: 10.50px;fill: #0072B2; font-family: "Montserrat", sans-serif;' textLength='26.16px' lengthAdjust='spacingAndGlyphs'>(HIC)</text>
-<text x='162.33' y='200.06' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='30.17px' lengthAdjust='spacingAndGlyphs'>Royal</text>
-<text x='195.48' y='200.06' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='53.77px' lengthAdjust='spacingAndGlyphs'>Voluntary</text>
-<text x='252.21' y='200.06' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='40.20px' lengthAdjust='spacingAndGlyphs'>Service</text>
-<text x='297.91' y='200.06' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='60.92px' lengthAdjust='spacingAndGlyphs'>[Volunteering]</text>
-<text x='364.33' y='200.06' style='font-size: 10.50px;fill: #0072B2; font-family: "Montserrat", sans-serif;' textLength='26.16px' lengthAdjust='spacingAndGlyphs'>(HIC)</text>
-<text x='215.44' y='183.64' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='38.58px' lengthAdjust='spacingAndGlyphs'>TECHO</text>
-<text x='259.52' y='183.64' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='51.89px' lengthAdjust='spacingAndGlyphs'>[Emergency</text>
-<text x='313.65' y='183.64' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='37.50px' lengthAdjust='spacingAndGlyphs'>housing]</text>
-<text x='356.65' y='183.64' style='font-size: 10.50px;fill: #E69F00; font-family: "Montserrat", sans-serif;' textLength='33.84px' lengthAdjust='spacingAndGlyphs'>(LMIC)</text>
-<text x='141.54' y='167.22' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='49.23px' lengthAdjust='spacingAndGlyphs'>Tearfund</text>
-<text x='196.27' y='167.22' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='41.84px' lengthAdjust='spacingAndGlyphs'>[Religious</text>
-<text x='240.35' y='167.22' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='49.80px' lengthAdjust='spacingAndGlyphs'>community</text>
-<text x='292.38' y='167.22' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='58.77px' lengthAdjust='spacingAndGlyphs'>engagement]</text>
-<text x='356.65' y='167.22' style='font-size: 10.50px;fill: #E69F00; font-family: "Montserrat", sans-serif;' textLength='33.84px' lengthAdjust='spacingAndGlyphs'>(LMIC)</text>
-<text x='132.05' y='150.80' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='36.30px' lengthAdjust='spacingAndGlyphs'>Fortify</text>
-<text x='171.32' y='150.80' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='36.81px' lengthAdjust='spacingAndGlyphs'>Health</text>
-<text x='213.63' y='150.80' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='43.94px' lengthAdjust='spacingAndGlyphs'>[Fortifying</text>
-<text x='259.80' y='150.80' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='26.70px' lengthAdjust='spacingAndGlyphs'>wheat</text>
-<text x='288.74' y='150.80' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='19.62px' lengthAdjust='spacingAndGlyphs'>flour</text>
-<text x='310.60' y='150.80' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='18.95px' lengthAdjust='spacingAndGlyphs'>with</text>
-<text x='331.79' y='150.80' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='19.36px' lengthAdjust='spacingAndGlyphs'>iron]</text>
-<text x='356.65' y='150.80' style='font-size: 10.50px;fill: #E69F00; font-family: "Montserrat", sans-serif;' textLength='33.84px' lengthAdjust='spacingAndGlyphs'>(LMIC)</text>
-<text x='191.58' y='134.38' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='67.42px' lengthAdjust='spacingAndGlyphs'>Earthenable</text>
-<text x='264.51' y='134.38' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='48.67px' lengthAdjust='spacingAndGlyphs'>[Upgrading</text>
-<text x='315.41' y='134.38' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='35.73px' lengthAdjust='spacingAndGlyphs'>flooring]</text>
-<text x='356.65' y='134.38' style='font-size: 10.50px;fill: #E69F00; font-family: "Montserrat", sans-serif;' textLength='33.84px' lengthAdjust='spacingAndGlyphs'>(LMIC)</text>
-<text x='153.49' y='117.96' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='42.25px' lengthAdjust='spacingAndGlyphs'>Shamiri</text>
-<text x='201.24' y='117.96' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='54.08px' lengthAdjust='spacingAndGlyphs'>[Task-shifted</text>
-<text x='257.55' y='117.96' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='25.94px' lengthAdjust='spacingAndGlyphs'>group</text>
-<text x='285.73' y='117.96' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='65.42px' lengthAdjust='spacingAndGlyphs'>psychotherapy]</text>
-<text x='356.65' y='117.96' style='font-size: 10.50px;fill: #E69F00; font-family: "Montserrat", sans-serif;' textLength='33.84px' lengthAdjust='spacingAndGlyphs'>(LMIC)</text>
-<text x='215.46' y='101.54' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='37.81px' lengthAdjust='spacingAndGlyphs'>ACTRA</text>
-<text x='258.77' y='101.54' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='20.02px' lengthAdjust='spacingAndGlyphs'>[CBT</text>
-<text x='281.02' y='101.54' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='8.62px' lengthAdjust='spacingAndGlyphs'>to</text>
-<text x='291.88' y='101.54' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='29.77px' lengthAdjust='spacingAndGlyphs'>reduce</text>
-<text x='323.88' y='101.54' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='27.27px' lengthAdjust='spacingAndGlyphs'>crime]</text>
-<text x='356.65' y='101.54' style='font-size: 10.50px;fill: #E69F00; font-family: "Montserrat", sans-serif;' textLength='33.84px' lengthAdjust='spacingAndGlyphs'>(LMIC)</text>
-<text x='125.19' y='85.12' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='70.55px' lengthAdjust='spacingAndGlyphs'>StrongMinds</text>
-<text x='201.24' y='85.12' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='54.08px' lengthAdjust='spacingAndGlyphs'>[Task-shifted</text>
-<text x='257.55' y='85.12' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='25.94px' lengthAdjust='spacingAndGlyphs'>group</text>
-<text x='285.73' y='85.12' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='65.42px' lengthAdjust='spacingAndGlyphs'>psychotherapy]</text>
-<text x='356.65' y='85.12' style='font-size: 10.50px;fill: #E69F00; font-family: "Montserrat", sans-serif;' textLength='33.84px' lengthAdjust='spacingAndGlyphs'>(LMIC)</text>
-<text x='126.93' y='68.70' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='58.66px' lengthAdjust='spacingAndGlyphs'>Friendship</text>
-<text x='188.55' y='68.70' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='35.36px' lengthAdjust='spacingAndGlyphs'>Bench</text>
-<text x='229.41' y='68.70' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='54.08px' lengthAdjust='spacingAndGlyphs'>[Task-shifted</text>
-<text x='285.73' y='68.70' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='65.42px' lengthAdjust='spacingAndGlyphs'>psychotherapy]</text>
-<text x='356.65' y='68.70' style='font-size: 10.50px;fill: #E69F00; font-family: "Montserrat", sans-serif;' textLength='33.84px' lengthAdjust='spacingAndGlyphs'>(LMIC)</text>
-<text x='38.51' y='52.28' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='70.94px' lengthAdjust='spacingAndGlyphs'>Hypothetical</text>
-<text x='112.41' y='52.28' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='54.69px' lengthAdjust='spacingAndGlyphs'>Parenting</text>
-<text x='172.60' y='52.28' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='23.58px' lengthAdjust='spacingAndGlyphs'>[Early</text>
-<text x='198.41' y='52.28' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='42.97px' lengthAdjust='spacingAndGlyphs'>childhood</text>
-<text x='243.62' y='52.28' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='53.88px' lengthAdjust='spacingAndGlyphs'>psychosocial</text>
-<text x='299.73' y='52.28' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='51.42px' lengthAdjust='spacingAndGlyphs'>stimulation]</text>
-<text x='356.65' y='52.28' style='font-size: 10.50px;fill: #E69F00; font-family: "Montserrat", sans-serif;' textLength='33.84px' lengthAdjust='spacingAndGlyphs'>(LMIC)</text>
-<text x='130.74' y='35.86' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='46.66px' lengthAdjust='spacingAndGlyphs'>Taimaka</text>
-<text x='182.90' y='35.86' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='38.27px' lengthAdjust='spacingAndGlyphs'>[Treating</text>
-<text x='223.40' y='35.86' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='23.95px' lengthAdjust='spacingAndGlyphs'>acute</text>
-<text x='249.58' y='35.86' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='53.67px' lengthAdjust='spacingAndGlyphs'>malnutrition</text>
-<text x='305.49' y='35.86' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='11.53px' lengthAdjust='spacingAndGlyphs'>for</text>
-<text x='319.26' y='35.86' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='31.89px' lengthAdjust='spacingAndGlyphs'>infants]</text>
-<text x='356.65' y='35.86' style='font-size: 10.50px;fill: #E69F00; font-family: "Montserrat", sans-serif;' textLength='33.84px' lengthAdjust='spacingAndGlyphs'>(LMIC)</text>
-<text x='23.05' y='19.44' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='25.97px' lengthAdjust='spacingAndGlyphs'>Pure</text>
-<text x='51.99' y='19.44' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='29.98px' lengthAdjust='spacingAndGlyphs'>Earth</text>
-<text x='84.94' y='19.44' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='43.08px' lengthAdjust='spacingAndGlyphs'>(Ghana)</text>
-<text x='133.52' y='19.44' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='43.45px' lengthAdjust='spacingAndGlyphs'>[Advocacy</text>
-<text x='179.21' y='19.44' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='11.53px' lengthAdjust='spacingAndGlyphs'>for</text>
-<text x='192.98' y='19.44' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='38.50px' lengthAdjust='spacingAndGlyphs'>reducing</text>
-<text x='233.71' y='19.44' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='18.08px' lengthAdjust='spacingAndGlyphs'>lead</text>
-<text x='254.02' y='19.44' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='38.94px' lengthAdjust='spacingAndGlyphs'>exposure</text>
-<text x='295.19' y='19.44' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='8.03px' lengthAdjust='spacingAndGlyphs'>in</text>
-<text x='305.46' y='19.44' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='45.69px' lengthAdjust='spacingAndGlyphs'>cosmetics]</text>
-<text x='356.65' y='19.44' style='font-size: 10.50px;fill: #E69F00; font-family: "Montserrat", sans-serif;' textLength='33.84px' lengthAdjust='spacingAndGlyphs'>(LMIC)</text>
-<polyline points='393.48,492.99 396.97,492.99 ' style='stroke-width: 1.07; stroke-linecap: butt;' />
-<polyline points='393.48,476.57 396.97,476.57 ' style='stroke-width: 1.07; stroke-linecap: butt;' />
-<polyline points='393.48,460.15 396.97,460.15 ' style='stroke-width: 1.07; stroke-linecap: butt;' />
-<polyline points='393.48,443.73 396.97,443.73 ' style='stroke-width: 1.07; stroke-linecap: butt;' />
-<polyline points='393.48,427.31 396.97,427.31 ' style='stroke-width: 1.07; stroke-linecap: butt;' />
-<polyline points='393.48,410.89 396.97,410.89 ' style='stroke-width: 1.07; stroke-linecap: butt;' />
-<polyline points='393.48,394.47 396.97,394.47 ' style='stroke-width: 1.07; stroke-linecap: butt;' />
-<polyline points='393.48,378.05 396.97,378.05 ' style='stroke-width: 1.07; stroke-linecap: butt;' />
-<polyline points='393.48,361.63 396.97,361.63 ' style='stroke-width: 1.07; stroke-linecap: butt;' />
-<polyline points='393.48,345.21 396.97,345.21 ' style='stroke-width: 1.07; stroke-linecap: butt;' />
-<polyline points='393.48,328.79 396.97,328.79 ' style='stroke-width: 1.07; stroke-linecap: butt;' />
-<polyline points='393.48,312.37 396.97,312.37 ' style='stroke-width: 1.07; stroke-linecap: butt;' />
-<polyline points='393.48,295.95 396.97,295.95 ' style='stroke-width: 1.07; stroke-linecap: butt;' />
-<polyline points='393.48,279.54 396.97,279.54 ' style='stroke-width: 1.07; stroke-linecap: butt;' />
-<polyline points='393.48,263.12 396.97,263.12 ' style='stroke-width: 1.07; stroke-linecap: butt;' />
-<polyline points='393.48,246.70 396.97,246.70 ' style='stroke-width: 1.07; stroke-linecap: butt;' />
-<polyline points='393.48,230.28 396.97,230.28 ' style='stroke-width: 1.07; stroke-linecap: butt;' />
-<polyline points='393.48,213.86 396.97,213.86 ' style='stroke-width: 1.07; stroke-linecap: butt;' />
-<polyline points='393.48,197.44 396.97,197.44 ' style='stroke-width: 1.07; stroke-linecap: butt;' />
-<polyline points='393.48,181.02 396.97,181.02 ' style='stroke-width: 1.07; stroke-linecap: butt;' />
-<polyline points='393.48,164.60 396.97,164.60 ' style='stroke-width: 1.07; stroke-linecap: butt;' />
-<polyline points='393.48,148.18 396.97,148.18 ' style='stroke-width: 1.07; stroke-linecap: butt;' />
-<polyline points='393.48,131.76 396.97,131.76 ' style='stroke-width: 1.07; stroke-linecap: butt;' />
-<polyline points='393.48,115.34 396.97,115.34 ' style='stroke-width: 1.07; stroke-linecap: butt;' />
-<polyline points='393.48,98.92 396.97,98.92 ' style='stroke-width: 1.07; stroke-linecap: butt;' />
-<polyline points='393.48,82.50 396.97,82.50 ' style='stroke-width: 1.07; stroke-linecap: butt;' />
-<polyline points='393.48,66.08 396.97,66.08 ' style='stroke-width: 1.07; stroke-linecap: butt;' />
-<polyline points='393.48,49.66 396.97,49.66 ' style='stroke-width: 1.07; stroke-linecap: butt;' />
-<polyline points='393.48,33.24 396.97,33.24 ' style='stroke-width: 1.07; stroke-linecap: butt;' />
-<polyline points='393.48,16.83 396.97,16.83 ' style='stroke-width: 1.07; stroke-linecap: butt;' />
-<polyline points='396.97,502.84 713.03,502.84 ' style='stroke-width: 1.07; stroke-linecap: square;' />
-<polyline points='402.82,506.33 402.82,502.84 ' style='stroke-width: 1.07; stroke-linecap: butt;' />
-<polyline points='451.59,506.33 451.59,502.84 ' style='stroke-width: 1.07; stroke-linecap: butt;' />
-<polyline points='500.37,506.33 500.37,502.84 ' style='stroke-width: 1.07; stroke-linecap: butt;' />
-<polyline points='549.14,506.33 549.14,502.84 ' style='stroke-width: 1.07; stroke-linecap: butt;' />
-<polyline points='597.92,506.33 597.92,502.84 ' style='stroke-width: 1.07; stroke-linecap: butt;' />
-<polyline points='646.69,506.33 646.69,502.84 ' style='stroke-width: 1.07; stroke-linecap: butt;' />
-<polyline points='695.47,506.33 695.47,502.84 ' style='stroke-width: 1.07; stroke-linecap: butt;' />
-<text x='402.82' y='516.67' text-anchor='middle' style='font-size: 10.50px; font-family: "Montserrat", sans-serif;' textLength='6.95px' lengthAdjust='spacingAndGlyphs'>0</text>
-<text x='451.59' y='516.67' text-anchor='middle' style='font-size: 10.50px; font-family: "Montserrat", sans-serif;' textLength='12.91px' lengthAdjust='spacingAndGlyphs'>20</text>
-<text x='500.37' y='516.67' text-anchor='middle' style='font-size: 10.50px; font-family: "Montserrat", sans-serif;' textLength='13.89px' lengthAdjust='spacingAndGlyphs'>40</text>
-<text x='549.14' y='516.67' text-anchor='middle' style='font-size: 10.50px; font-family: "Montserrat", sans-serif;' textLength='13.34px' lengthAdjust='spacingAndGlyphs'>60</text>
-<text x='597.92' y='516.67' text-anchor='middle' style='font-size: 10.50px; font-family: "Montserrat", sans-serif;' textLength='13.66px' lengthAdjust='spacingAndGlyphs'>80</text>
-<text x='646.69' y='516.67' text-anchor='middle' style='font-size: 10.50px; font-family: "Montserrat", sans-serif;' textLength='17.70px' lengthAdjust='spacingAndGlyphs'>100</text>
-<text x='695.47' y='516.67' text-anchor='middle' style='font-size: 10.50px; font-family: "Montserrat", sans-serif;' textLength='16.70px' lengthAdjust='spacingAndGlyphs'>120</text>
-<text x='555.00' y='530.64' text-anchor='middle' style='font-size: 12.00px; font-family: "Montserrat", sans-serif;' textLength='223.89px' lengthAdjust='spacingAndGlyphs'>WELLBYs created per $1,000 donated</text>
-<rect x='550.02' y='154.91' width='133.48' height='249.59' style='stroke-width: 0.75;' />
-<text x='555.00' y='165.89' style='font-size: 10.00px; font-family: "Montserrat", sans-serif;' textLength='47.22px' lengthAdjust='spacingAndGlyphs'>Evaluator</text>
-<circle cx='562.67' cy='181.53' r='5.79' style='stroke-width: 0.90; stroke: #2361B7; fill: #2361B7;' />
-<circle cx='562.67' cy='196.87' r='5.79' style='stroke-width: 0.90; stroke: #CD5C5C; fill: #CD5C5C;' />
-<circle cx='562.67' cy='212.22' r='5.79' style='stroke-width: 0.90; stroke: #73937E; fill: #73937E;' />
-<circle cx='562.67' cy='227.56' r='5.79' style='stroke-width: 0.90; stroke: #F4C430; fill: #F4C430;' />
-<text x='577.31' y='184.69' style='font-size: 9.00px; font-family: "Montserrat", sans-serif;' textLength='101.20px' lengthAdjust='spacingAndGlyphs'>Happier Lives Institute</text>
-<text x='577.31' y='200.03' style='font-size: 9.00px; font-family: "Montserrat", sans-serif;' textLength='98.67px' lengthAdjust='spacingAndGlyphs'>Krekel and colleagues</text>
-<text x='577.31' y='215.37' style='font-size: 9.00px; font-family: "Montserrat", sans-serif;' textLength='93.97px' lengthAdjust='spacingAndGlyphs'>Pro Bono Economics</text>
-<text x='577.31' y='230.71' style='font-size: 9.00px; font-family: "Montserrat", sans-serif;' textLength='52.95px' lengthAdjust='spacingAndGlyphs'>State of Life</text>
-<text x='555.00' y='257.17' style='font-size: 10.00px; font-family: "Montserrat", sans-serif;' textLength='85.89px' lengthAdjust='spacingAndGlyphs'>Depth of analysis</text>
-<circle cx='563.50' cy='272.82' r='1.52' style='stroke-width: 0.90; fill: #000000;' />
-<circle cx='563.50' cy='288.16' r='4.60' style='stroke-width: 0.90; fill: #000000;' />
-<circle cx='563.50' cy='304.33' r='6.85' style='stroke-width: 0.90; fill: #000000;' />
-<text x='578.98' y='275.97' style='font-size: 9.00px; font-family: "Montserrat", sans-serif;' textLength='35.17px' lengthAdjust='spacingAndGlyphs'>Shallow</text>
-<text x='578.98' y='291.31' style='font-size: 9.00px; font-family: "Montserrat", sans-serif;' textLength='38.16px' lengthAdjust='spacingAndGlyphs'>Medium</text>
-<text x='578.98' y='307.49' style='font-size: 9.00px; font-family: "Montserrat", sans-serif;' textLength='39.72px' lengthAdjust='spacingAndGlyphs'>In-depth</text>
+<g clip-path='url(#cpMC4wMHw3MjAuMDB8MC4wMHw1NTguMDA=)'>
+<polyline points='396.97,520.84 396.97,6.97 ' style='stroke-width: 1.07; stroke-linecap: square;' />
+<text x='161.91' y='513.57' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='32.36px' lengthAdjust='spacingAndGlyphs'>Guide</text>
+<text x='197.24' y='513.57' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='28.47px' lengthAdjust='spacingAndGlyphs'>Dogs</text>
+<text x='228.68' y='513.57' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='16.05px' lengthAdjust='spacingAndGlyphs'>UK</text>
+<text x='250.23' y='513.57' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='28.19px' lengthAdjust='spacingAndGlyphs'>[Guide</text>
+<text x='280.65' y='513.57' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='21.06px' lengthAdjust='spacingAndGlyphs'>dogs</text>
+<text x='303.94' y='513.57' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='11.53px' lengthAdjust='spacingAndGlyphs'>for</text>
+<text x='317.71' y='513.57' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='14.34px' lengthAdjust='spacingAndGlyphs'>the</text>
+<text x='334.29' y='513.57' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='24.55px' lengthAdjust='spacingAndGlyphs'>blind]</text>
+<text x='364.33' y='513.57' style='font-size: 10.50px;fill: #0072B2; font-family: "Montserrat", sans-serif;' textLength='26.16px' lengthAdjust='spacingAndGlyphs'>(HIC)</text>
+<text x='70.43' y='497.10' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='70.94px' lengthAdjust='spacingAndGlyphs'>Hypothetical</text>
+<text x='144.33' y='497.10' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='52.80px' lengthAdjust='spacingAndGlyphs'>homeless</text>
+<text x='200.10' y='497.10' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='38.27px' lengthAdjust='spacingAndGlyphs'>charity</text>
+<text x='241.33' y='497.10' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='13.70px' lengthAdjust='spacingAndGlyphs'>(2)</text>
+<text x='260.54' y='497.10' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='38.66px' lengthAdjust='spacingAndGlyphs'>[Housing</text>
+<text x='301.43' y='497.10' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='11.53px' lengthAdjust='spacingAndGlyphs'>for</text>
+<text x='315.19' y='497.10' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='43.64px' lengthAdjust='spacingAndGlyphs'>homeless]</text>
+<text x='364.33' y='497.10' style='font-size: 10.50px;fill: #0072B2; font-family: "Montserrat", sans-serif;' textLength='26.16px' lengthAdjust='spacingAndGlyphs'>(HIC)</text>
+<text x='48.33' y='480.63' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='70.94px' lengthAdjust='spacingAndGlyphs'>Hypothetical</text>
+<text x='122.24' y='480.63' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='52.80px' lengthAdjust='spacingAndGlyphs'>homeless</text>
+<text x='178.01' y='480.63' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='38.27px' lengthAdjust='spacingAndGlyphs'>charity</text>
+<text x='219.24' y='480.63' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='11.73px' lengthAdjust='spacingAndGlyphs'>(1)</text>
+<text x='236.48' y='480.63' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='23.66px' lengthAdjust='spacingAndGlyphs'>[Cash</text>
+<text x='262.37' y='480.63' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='36.83px' lengthAdjust='spacingAndGlyphs'>transfers</text>
+<text x='301.43' y='480.63' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='11.53px' lengthAdjust='spacingAndGlyphs'>for</text>
+<text x='315.19' y='480.63' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='43.64px' lengthAdjust='spacingAndGlyphs'>homeless]</text>
+<text x='364.33' y='480.63' style='font-size: 10.50px;fill: #0072B2; font-family: "Montserrat", sans-serif;' textLength='26.16px' lengthAdjust='spacingAndGlyphs'>(HIC)</text>
+<text x='56.73' y='464.16' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='44.83px' lengthAdjust='spacingAndGlyphs'>Football</text>
+<text x='104.52' y='464.16' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='42.11px' lengthAdjust='spacingAndGlyphs'>Beyond</text>
+<text x='149.60' y='464.16' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='43.34px' lengthAdjust='spacingAndGlyphs'>Borders</text>
+<text x='198.44' y='464.16' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='49.34px' lengthAdjust='spacingAndGlyphs'>[Mentoring,</text>
+<text x='250.02' y='464.16' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='51.00px' lengthAdjust='spacingAndGlyphs'>counselling,</text>
+<text x='303.26' y='464.16' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='16.53px' lengthAdjust='spacingAndGlyphs'>and</text>
+<text x='322.02' y='464.16' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='36.81px' lengthAdjust='spacingAndGlyphs'>exercise]</text>
+<text x='364.33' y='464.16' style='font-size: 10.50px;fill: #0072B2; font-family: "Montserrat", sans-serif;' textLength='26.16px' lengthAdjust='spacingAndGlyphs'>(HIC)</text>
+<text x='29.73' y='447.69' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='46.02px' lengthAdjust='spacingAndGlyphs'>Walking</text>
+<text x='78.71' y='447.69' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='24.81px' lengthAdjust='spacingAndGlyphs'>with</text>
+<text x='106.49' y='447.69' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='18.48px' lengthAdjust='spacingAndGlyphs'>the</text>
+<text x='127.94' y='447.69' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='54.19px' lengthAdjust='spacingAndGlyphs'>Wounded</text>
+<text x='185.10' y='447.69' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='70.97px' lengthAdjust='spacingAndGlyphs'>Employment</text>
+<text x='261.57' y='447.69' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='58.62px' lengthAdjust='spacingAndGlyphs'>[Employment</text>
+<text x='322.43' y='447.69' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='36.41px' lengthAdjust='spacingAndGlyphs'>support]</text>
+<text x='364.33' y='447.69' style='font-size: 10.50px;fill: #0072B2; font-family: "Montserrat", sans-serif;' textLength='26.16px' lengthAdjust='spacingAndGlyphs'>(HIC)</text>
+<text x='210.41' y='431.22' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='19.28px' lengthAdjust='spacingAndGlyphs'>Get</text>
+<text x='232.66' y='431.22' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='20.64px' lengthAdjust='spacingAndGlyphs'>Out</text>
+<text x='256.27' y='431.22' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='19.28px' lengthAdjust='spacingAndGlyphs'>Get</text>
+<text x='278.52' y='431.22' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='34.75px' lengthAdjust='spacingAndGlyphs'>Active</text>
+<text x='318.77' y='431.22' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='40.06px' lengthAdjust='spacingAndGlyphs'>[Exercise]</text>
+<text x='364.33' y='431.22' style='font-size: 10.50px;fill: #0072B2; font-family: "Montserrat", sans-serif;' textLength='26.16px' lengthAdjust='spacingAndGlyphs'>(HIC)</text>
+<text x='199.94' y='414.75' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='38.39px' lengthAdjust='spacingAndGlyphs'>Free2B</text>
+<text x='243.83' y='414.75' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='37.36px' lengthAdjust='spacingAndGlyphs'>[LGBTQ+</text>
+<text x='283.43' y='414.75' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='24.73px' lengthAdjust='spacingAndGlyphs'>youth</text>
+<text x='310.40' y='414.75' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='48.44px' lengthAdjust='spacingAndGlyphs'>mentoring]</text>
+<text x='364.33' y='414.75' style='font-size: 10.50px;fill: #0072B2; font-family: "Montserrat", sans-serif;' textLength='26.16px' lengthAdjust='spacingAndGlyphs'>(HIC)</text>
+<text x='151.29' y='398.28' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='20.41px' lengthAdjust='spacingAndGlyphs'>The</text>
+<text x='174.66' y='398.28' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='30.77px' lengthAdjust='spacingAndGlyphs'>Wave</text>
+<text x='208.40' y='398.28' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='39.58px' lengthAdjust='spacingAndGlyphs'>Project</text>
+<text x='253.48' y='398.28' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='47.55px' lengthAdjust='spacingAndGlyphs'>[Mentoring</text>
+<text x='303.26' y='398.28' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='16.53px' lengthAdjust='spacingAndGlyphs'>and</text>
+<text x='322.02' y='398.28' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='36.81px' lengthAdjust='spacingAndGlyphs'>exercise]</text>
+<text x='364.33' y='398.28' style='font-size: 10.50px;fill: #0072B2; font-family: "Montserrat", sans-serif;' textLength='26.16px' lengthAdjust='spacingAndGlyphs'>(HIC)</text>
+<text x='72.33' y='381.81' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='63.64px' lengthAdjust='spacingAndGlyphs'>Restoration</text>
+<text x='138.94' y='381.81' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='31.00px' lengthAdjust='spacingAndGlyphs'>Trust:</text>
+<text x='172.91' y='381.81' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='40.45px' lengthAdjust='spacingAndGlyphs'>Human</text>
+<text x='216.33' y='381.81' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='36.38px' lengthAdjust='spacingAndGlyphs'>Henge</text>
+<text x='258.21' y='381.81' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='32.47px' lengthAdjust='spacingAndGlyphs'>[Mental</text>
+<text x='292.91' y='381.81' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='27.28px' lengthAdjust='spacingAndGlyphs'>health</text>
+<text x='322.43' y='381.81' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='36.41px' lengthAdjust='spacingAndGlyphs'>support]</text>
+<text x='364.33' y='381.81' style='font-size: 10.50px;fill: #0072B2; font-family: "Montserrat", sans-serif;' textLength='26.16px' lengthAdjust='spacingAndGlyphs'>(HIC)</text>
+<text x='46.46' y='365.34' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='41.59px' lengthAdjust='spacingAndGlyphs'>Factory</text>
+<text x='91.02' y='365.34' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='71.41px' lengthAdjust='spacingAndGlyphs'>International</text>
+<text x='165.40' y='365.34' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='42.64px' lengthAdjust='spacingAndGlyphs'>Schools</text>
+<text x='211.01' y='365.34' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='65.55px' lengthAdjust='spacingAndGlyphs'>Programme</text>
+<text x='282.05' y='365.34' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='15.78px' lengthAdjust='spacingAndGlyphs'>[Art</text>
+<text x='300.07' y='365.34' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='58.77px' lengthAdjust='spacingAndGlyphs'>engagement]</text>
+<text x='364.33' y='365.34' style='font-size: 10.50px;fill: #0072B2; font-family: "Montserrat", sans-serif;' textLength='26.16px' lengthAdjust='spacingAndGlyphs'>(HIC)</text>
+<text x='38.62' y='348.87' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='46.02px' lengthAdjust='spacingAndGlyphs'>Walking</text>
+<text x='87.60' y='348.87' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='24.81px' lengthAdjust='spacingAndGlyphs'>with</text>
+<text x='115.38' y='348.87' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='18.48px' lengthAdjust='spacingAndGlyphs'>the</text>
+<text x='136.83' y='348.87' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='54.19px' lengthAdjust='spacingAndGlyphs'>Wounded</text>
+<text x='193.99' y='348.87' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='28.75px' lengthAdjust='spacingAndGlyphs'>Head</text>
+<text x='225.71' y='348.87' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='27.00px' lengthAdjust='spacingAndGlyphs'>Start</text>
+<text x='258.21' y='348.87' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='32.47px' lengthAdjust='spacingAndGlyphs'>[Mental</text>
+<text x='292.91' y='348.87' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='27.28px' lengthAdjust='spacingAndGlyphs'>health</text>
+<text x='322.43' y='348.87' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='36.41px' lengthAdjust='spacingAndGlyphs'>support]</text>
+<text x='364.33' y='348.87' style='font-size: 10.50px;fill: #0072B2; font-family: "Montserrat", sans-serif;' textLength='26.16px' lengthAdjust='spacingAndGlyphs'>(HIC)</text>
+<text x='163.37' y='332.40' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='41.38px' lengthAdjust='spacingAndGlyphs'>Power2</text>
+<text x='207.71' y='332.40' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='66.91px' lengthAdjust='spacingAndGlyphs'>Rediscovery</text>
+<text x='280.12' y='332.40' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='28.05px' lengthAdjust='spacingAndGlyphs'>[Youth</text>
+<text x='310.40' y='332.40' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='48.44px' lengthAdjust='spacingAndGlyphs'>mentoring]</text>
+<text x='364.33' y='332.40' style='font-size: 10.50px;fill: #0072B2; font-family: "Montserrat", sans-serif;' textLength='26.16px' lengthAdjust='spacingAndGlyphs'>(HIC)</text>
+<text x='174.21' y='315.93' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='23.80px' lengthAdjust='spacingAndGlyphs'>Safe</text>
+<text x='200.98' y='315.93' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='58.05px' lengthAdjust='spacingAndGlyphs'>Soulmates</text>
+<text x='264.52' y='315.93' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='53.70px' lengthAdjust='spacingAndGlyphs'>[Community</text>
+<text x='320.46' y='315.93' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='38.38px' lengthAdjust='spacingAndGlyphs'>building]</text>
+<text x='364.33' y='315.93' style='font-size: 10.50px;fill: #0072B2; font-family: "Montserrat", sans-serif;' textLength='26.16px' lengthAdjust='spacingAndGlyphs'>(HIC)</text>
+<text x='117.91' y='299.46' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='41.86px' lengthAdjust='spacingAndGlyphs'>London</text>
+<text x='162.74' y='299.46' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='32.38px' lengthAdjust='spacingAndGlyphs'>Youth</text>
+<text x='198.08' y='299.46' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='50.22px' lengthAdjust='spacingAndGlyphs'>Rowing’s</text>
+<text x='251.27' y='299.46' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='34.75px' lengthAdjust='spacingAndGlyphs'>Active</text>
+<text x='288.99' y='299.46' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='24.28px' lengthAdjust='spacingAndGlyphs'>Row</text>
+<text x='318.77' y='299.46' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='40.06px' lengthAdjust='spacingAndGlyphs'>[Exercise]</text>
+<text x='364.33' y='299.46' style='font-size: 10.50px;fill: #0072B2; font-family: "Montserrat", sans-serif;' textLength='26.16px' lengthAdjust='spacingAndGlyphs'>(HIC)</text>
+<text x='204.38' y='282.99' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='44.39px' lengthAdjust='spacingAndGlyphs'>Parkrun</text>
+<text x='254.27' y='282.99' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='37.36px' lengthAdjust='spacingAndGlyphs'>[Exercise</text>
+<text x='293.87' y='282.99' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='5.69px' lengthAdjust='spacingAndGlyphs'>&amp;</text>
+<text x='301.79' y='282.99' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='57.05px' lengthAdjust='spacingAndGlyphs'>volunteering]</text>
+<text x='364.33' y='282.99' style='font-size: 10.50px;fill: #0072B2; font-family: "Montserrat", sans-serif;' textLength='26.16px' lengthAdjust='spacingAndGlyphs'>(HIC)</text>
+<text x='159.44' y='266.52' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='48.72px' lengthAdjust='spacingAndGlyphs'>Mandem</text>
+<text x='211.13' y='266.52' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='47.89px' lengthAdjust='spacingAndGlyphs'>Meetups</text>
+<text x='264.52' y='266.52' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='53.70px' lengthAdjust='spacingAndGlyphs'>[Community</text>
+<text x='320.46' y='266.52' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='38.38px' lengthAdjust='spacingAndGlyphs'>building]</text>
+<text x='364.33' y='266.52' style='font-size: 10.50px;fill: #0072B2; font-family: "Montserrat", sans-serif;' textLength='26.16px' lengthAdjust='spacingAndGlyphs'>(HIC)</text>
+<text x='213.05' y='250.05' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='67.17px' lengthAdjust='spacingAndGlyphs'>GiveDirectly</text>
+<text x='285.73' y='250.05' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='23.66px' lengthAdjust='spacingAndGlyphs'>[Cash</text>
+<text x='311.62' y='250.05' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='39.53px' lengthAdjust='spacingAndGlyphs'>transfers]</text>
+<text x='356.65' y='250.05' style='font-size: 10.50px;fill: #E69F00; font-family: "Montserrat", sans-serif;' textLength='33.84px' lengthAdjust='spacingAndGlyphs'>(LMIC)</text>
+<text x='153.07' y='233.58' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='36.12px' lengthAdjust='spacingAndGlyphs'>Action</text>
+<text x='192.16' y='233.58' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='15.39px' lengthAdjust='spacingAndGlyphs'>for</text>
+<text x='210.52' y='233.58' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='57.70px' lengthAdjust='spacingAndGlyphs'>Happiness</text>
+<text x='273.73' y='233.58' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='47.61px' lengthAdjust='spacingAndGlyphs'>[Happiness</text>
+<text x='323.57' y='233.58' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='35.27px' lengthAdjust='spacingAndGlyphs'>courses]</text>
+<text x='364.33' y='233.58' style='font-size: 10.50px;fill: #0072B2; font-family: "Montserrat", sans-serif;' textLength='26.16px' lengthAdjust='spacingAndGlyphs'>(HIC)</text>
+<text x='162.33' y='217.11' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='30.17px' lengthAdjust='spacingAndGlyphs'>Royal</text>
+<text x='195.48' y='217.11' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='53.77px' lengthAdjust='spacingAndGlyphs'>Voluntary</text>
+<text x='252.21' y='217.11' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='40.20px' lengthAdjust='spacingAndGlyphs'>Service</text>
+<text x='297.91' y='217.11' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='60.92px' lengthAdjust='spacingAndGlyphs'>[Volunteering]</text>
+<text x='364.33' y='217.11' style='font-size: 10.50px;fill: #0072B2; font-family: "Montserrat", sans-serif;' textLength='26.16px' lengthAdjust='spacingAndGlyphs'>(HIC)</text>
+<text x='215.44' y='200.64' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='38.58px' lengthAdjust='spacingAndGlyphs'>TECHO</text>
+<text x='259.52' y='200.64' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='51.89px' lengthAdjust='spacingAndGlyphs'>[Emergency</text>
+<text x='313.65' y='200.64' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='37.50px' lengthAdjust='spacingAndGlyphs'>housing]</text>
+<text x='356.65' y='200.64' style='font-size: 10.50px;fill: #E69F00; font-family: "Montserrat", sans-serif;' textLength='33.84px' lengthAdjust='spacingAndGlyphs'>(LMIC)</text>
+<text x='141.54' y='184.17' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='49.23px' lengthAdjust='spacingAndGlyphs'>Tearfund</text>
+<text x='196.27' y='184.17' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='41.84px' lengthAdjust='spacingAndGlyphs'>[Religious</text>
+<text x='240.35' y='184.17' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='49.80px' lengthAdjust='spacingAndGlyphs'>community</text>
+<text x='292.38' y='184.17' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='58.77px' lengthAdjust='spacingAndGlyphs'>engagement]</text>
+<text x='356.65' y='184.17' style='font-size: 10.50px;fill: #E69F00; font-family: "Montserrat", sans-serif;' textLength='33.84px' lengthAdjust='spacingAndGlyphs'>(LMIC)</text>
+<text x='132.05' y='167.70' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='36.30px' lengthAdjust='spacingAndGlyphs'>Fortify</text>
+<text x='171.32' y='167.70' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='36.81px' lengthAdjust='spacingAndGlyphs'>Health</text>
+<text x='213.63' y='167.70' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='43.94px' lengthAdjust='spacingAndGlyphs'>[Fortifying</text>
+<text x='259.80' y='167.70' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='26.70px' lengthAdjust='spacingAndGlyphs'>wheat</text>
+<text x='288.74' y='167.70' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='19.62px' lengthAdjust='spacingAndGlyphs'>flour</text>
+<text x='310.60' y='167.70' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='18.95px' lengthAdjust='spacingAndGlyphs'>with</text>
+<text x='331.79' y='167.70' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='19.36px' lengthAdjust='spacingAndGlyphs'>iron]</text>
+<text x='356.65' y='167.70' style='font-size: 10.50px;fill: #E69F00; font-family: "Montserrat", sans-serif;' textLength='33.84px' lengthAdjust='spacingAndGlyphs'>(LMIC)</text>
+<text x='126.93' y='151.23' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='58.66px' lengthAdjust='spacingAndGlyphs'>Friendship</text>
+<text x='188.55' y='151.23' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='35.36px' lengthAdjust='spacingAndGlyphs'>Bench</text>
+<text x='229.41' y='151.23' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='54.08px' lengthAdjust='spacingAndGlyphs'>[Task-shifted</text>
+<text x='285.73' y='151.23' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='65.42px' lengthAdjust='spacingAndGlyphs'>psychotherapy]</text>
+<text x='356.65' y='151.23' style='font-size: 10.50px;fill: #E69F00; font-family: "Montserrat", sans-serif;' textLength='33.84px' lengthAdjust='spacingAndGlyphs'>(LMIC)</text>
+<text x='191.58' y='134.76' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='67.42px' lengthAdjust='spacingAndGlyphs'>Earthenable</text>
+<text x='264.51' y='134.76' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='48.67px' lengthAdjust='spacingAndGlyphs'>[Upgrading</text>
+<text x='315.41' y='134.76' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='35.73px' lengthAdjust='spacingAndGlyphs'>flooring]</text>
+<text x='356.65' y='134.76' style='font-size: 10.50px;fill: #E69F00; font-family: "Montserrat", sans-serif;' textLength='33.84px' lengthAdjust='spacingAndGlyphs'>(LMIC)</text>
+<text x='153.49' y='118.29' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='42.25px' lengthAdjust='spacingAndGlyphs'>Shamiri</text>
+<text x='201.24' y='118.29' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='54.08px' lengthAdjust='spacingAndGlyphs'>[Task-shifted</text>
+<text x='257.55' y='118.29' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='25.94px' lengthAdjust='spacingAndGlyphs'>group</text>
+<text x='285.73' y='118.29' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='65.42px' lengthAdjust='spacingAndGlyphs'>psychotherapy]</text>
+<text x='356.65' y='118.29' style='font-size: 10.50px;fill: #E69F00; font-family: "Montserrat", sans-serif;' textLength='33.84px' lengthAdjust='spacingAndGlyphs'>(LMIC)</text>
+<text x='215.46' y='101.82' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='37.81px' lengthAdjust='spacingAndGlyphs'>ACTRA</text>
+<text x='258.77' y='101.82' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='20.02px' lengthAdjust='spacingAndGlyphs'>[CBT</text>
+<text x='281.02' y='101.82' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='8.62px' lengthAdjust='spacingAndGlyphs'>to</text>
+<text x='291.88' y='101.82' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='29.77px' lengthAdjust='spacingAndGlyphs'>reduce</text>
+<text x='323.88' y='101.82' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='27.27px' lengthAdjust='spacingAndGlyphs'>crime]</text>
+<text x='356.65' y='101.82' style='font-size: 10.50px;fill: #E69F00; font-family: "Montserrat", sans-serif;' textLength='33.84px' lengthAdjust='spacingAndGlyphs'>(LMIC)</text>
+<text x='38.51' y='85.35' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='70.94px' lengthAdjust='spacingAndGlyphs'>Hypothetical</text>
+<text x='112.41' y='85.35' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='54.69px' lengthAdjust='spacingAndGlyphs'>Parenting</text>
+<text x='172.60' y='85.35' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='23.58px' lengthAdjust='spacingAndGlyphs'>[Early</text>
+<text x='198.41' y='85.35' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='42.97px' lengthAdjust='spacingAndGlyphs'>childhood</text>
+<text x='243.62' y='85.35' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='53.88px' lengthAdjust='spacingAndGlyphs'>psychosocial</text>
+<text x='299.73' y='85.35' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='51.42px' lengthAdjust='spacingAndGlyphs'>stimulation]</text>
+<text x='356.65' y='85.35' style='font-size: 10.50px;fill: #E69F00; font-family: "Montserrat", sans-serif;' textLength='33.84px' lengthAdjust='spacingAndGlyphs'>(LMIC)</text>
+<text x='130.74' y='68.88' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='46.66px' lengthAdjust='spacingAndGlyphs'>Taimaka</text>
+<text x='182.90' y='68.88' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='38.27px' lengthAdjust='spacingAndGlyphs'>[Treating</text>
+<text x='223.40' y='68.88' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='23.95px' lengthAdjust='spacingAndGlyphs'>acute</text>
+<text x='249.58' y='68.88' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='53.67px' lengthAdjust='spacingAndGlyphs'>malnutrition</text>
+<text x='305.49' y='68.88' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='11.53px' lengthAdjust='spacingAndGlyphs'>for</text>
+<text x='319.26' y='68.88' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='31.89px' lengthAdjust='spacingAndGlyphs'>infants]</text>
+<text x='356.65' y='68.88' style='font-size: 10.50px;fill: #E69F00; font-family: "Montserrat", sans-serif;' textLength='33.84px' lengthAdjust='spacingAndGlyphs'>(LMIC)</text>
+<text x='125.19' y='52.41' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='70.55px' lengthAdjust='spacingAndGlyphs'>StrongMinds</text>
+<text x='201.24' y='52.41' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='54.08px' lengthAdjust='spacingAndGlyphs'>[Task-shifted</text>
+<text x='257.55' y='52.41' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='25.94px' lengthAdjust='spacingAndGlyphs'>group</text>
+<text x='285.73' y='52.41' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='65.42px' lengthAdjust='spacingAndGlyphs'>psychotherapy]</text>
+<text x='356.65' y='52.41' style='font-size: 10.50px;fill: #E69F00; font-family: "Montserrat", sans-serif;' textLength='33.84px' lengthAdjust='spacingAndGlyphs'>(LMIC)</text>
+<text x='71.83' y='35.94' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='26.59px' lengthAdjust='spacingAndGlyphs'>Kaya</text>
+<text x='101.40' y='35.94' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='37.94px' lengthAdjust='spacingAndGlyphs'>Guides</text>
+<text x='144.83' y='35.94' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='33.95px' lengthAdjust='spacingAndGlyphs'>[Guided</text>
+<text x='181.02' y='35.94' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='36.55px' lengthAdjust='spacingAndGlyphs'>self-help</text>
+<text x='219.80' y='35.94' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='11.53px' lengthAdjust='spacingAndGlyphs'>for</text>
+<text x='233.57' y='35.94' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='46.75px' lengthAdjust='spacingAndGlyphs'>depression</text>
+<text x='282.55' y='35.94' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='18.23px' lengthAdjust='spacingAndGlyphs'>over</text>
+<text x='303.02' y='35.94' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='48.12px' lengthAdjust='spacingAndGlyphs'>WhatsApp]</text>
+<text x='356.65' y='35.94' style='font-size: 10.50px;fill: #E69F00; font-family: "Montserrat", sans-serif;' textLength='33.84px' lengthAdjust='spacingAndGlyphs'>(LMIC)</text>
+<text x='23.05' y='19.47' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='25.97px' lengthAdjust='spacingAndGlyphs'>Pure</text>
+<text x='51.99' y='19.47' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='29.98px' lengthAdjust='spacingAndGlyphs'>Earth</text>
+<text x='84.94' y='19.47' style='font-size: 10.50px; font-weight: bold; font-family: "Montserrat", sans-serif;' textLength='43.08px' lengthAdjust='spacingAndGlyphs'>(Ghana)</text>
+<text x='133.52' y='19.47' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='43.45px' lengthAdjust='spacingAndGlyphs'>[Advocacy</text>
+<text x='179.21' y='19.47' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='11.53px' lengthAdjust='spacingAndGlyphs'>for</text>
+<text x='192.98' y='19.47' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='38.50px' lengthAdjust='spacingAndGlyphs'>reducing</text>
+<text x='233.71' y='19.47' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='18.08px' lengthAdjust='spacingAndGlyphs'>lead</text>
+<text x='254.02' y='19.47' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='38.94px' lengthAdjust='spacingAndGlyphs'>exposure</text>
+<text x='295.19' y='19.47' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='8.03px' lengthAdjust='spacingAndGlyphs'>in</text>
+<text x='305.46' y='19.47' style='font-size: 8.50px; font-family: "Montserrat", sans-serif;' textLength='45.69px' lengthAdjust='spacingAndGlyphs'>cosmetics]</text>
+<text x='356.65' y='19.47' style='font-size: 10.50px;fill: #E69F00; font-family: "Montserrat", sans-serif;' textLength='33.84px' lengthAdjust='spacingAndGlyphs'>(LMIC)</text>
+<polyline points='393.48,510.96 396.97,510.96 ' style='stroke-width: 1.07; stroke-linecap: butt;' />
+<polyline points='393.48,494.49 396.97,494.49 ' style='stroke-width: 1.07; stroke-linecap: butt;' />
+<polyline points='393.48,478.02 396.97,478.02 ' style='stroke-width: 1.07; stroke-linecap: butt;' />
+<polyline points='393.48,461.55 396.97,461.55 ' style='stroke-width: 1.07; stroke-linecap: butt;' />
+<polyline points='393.48,445.08 396.97,445.08 ' style='stroke-width: 1.07; stroke-linecap: butt;' />
+<polyline points='393.48,428.61 396.97,428.61 ' style='stroke-width: 1.07; stroke-linecap: butt;' />
+<polyline points='393.48,412.14 396.97,412.14 ' style='stroke-width: 1.07; stroke-linecap: butt;' />
+<polyline points='393.48,395.67 396.97,395.67 ' style='stroke-width: 1.07; stroke-linecap: butt;' />
+<polyline points='393.48,379.20 396.97,379.20 ' style='stroke-width: 1.07; stroke-linecap: butt;' />
+<polyline points='393.48,362.73 396.97,362.73 ' style='stroke-width: 1.07; stroke-linecap: butt;' />
+<polyline points='393.48,346.26 396.97,346.26 ' style='stroke-width: 1.07; stroke-linecap: butt;' />
+<polyline points='393.48,329.79 396.97,329.79 ' style='stroke-width: 1.07; stroke-linecap: butt;' />
+<polyline points='393.48,313.32 396.97,313.32 ' style='stroke-width: 1.07; stroke-linecap: butt;' />
+<polyline points='393.48,296.85 396.97,296.85 ' style='stroke-width: 1.07; stroke-linecap: butt;' />
+<polyline points='393.48,280.38 396.97,280.38 ' style='stroke-width: 1.07; stroke-linecap: butt;' />
+<polyline points='393.48,263.91 396.97,263.91 ' style='stroke-width: 1.07; stroke-linecap: butt;' />
+<polyline points='393.48,247.44 396.97,247.44 ' style='stroke-width: 1.07; stroke-linecap: butt;' />
+<polyline points='393.48,230.97 396.97,230.97 ' style='stroke-width: 1.07; stroke-linecap: butt;' />
+<polyline points='393.48,214.50 396.97,214.50 ' style='stroke-width: 1.07; stroke-linecap: butt;' />
+<polyline points='393.48,198.03 396.97,198.03 ' style='stroke-width: 1.07; stroke-linecap: butt;' />
+<polyline points='393.48,181.56 396.97,181.56 ' style='stroke-width: 1.07; stroke-linecap: butt;' />
+<polyline points='393.48,165.09 396.97,165.09 ' style='stroke-width: 1.07; stroke-linecap: butt;' />
+<polyline points='393.48,148.62 396.97,148.62 ' style='stroke-width: 1.07; stroke-linecap: butt;' />
+<polyline points='393.48,132.15 396.97,132.15 ' style='stroke-width: 1.07; stroke-linecap: butt;' />
+<polyline points='393.48,115.68 396.97,115.68 ' style='stroke-width: 1.07; stroke-linecap: butt;' />
+<polyline points='393.48,99.21 396.97,99.21 ' style='stroke-width: 1.07; stroke-linecap: butt;' />
+<polyline points='393.48,82.74 396.97,82.74 ' style='stroke-width: 1.07; stroke-linecap: butt;' />
+<polyline points='393.48,66.27 396.97,66.27 ' style='stroke-width: 1.07; stroke-linecap: butt;' />
+<polyline points='393.48,49.80 396.97,49.80 ' style='stroke-width: 1.07; stroke-linecap: butt;' />
+<polyline points='393.48,33.33 396.97,33.33 ' style='stroke-width: 1.07; stroke-linecap: butt;' />
+<polyline points='393.48,16.86 396.97,16.86 ' style='stroke-width: 1.07; stroke-linecap: butt;' />
+<polyline points='396.97,520.84 713.03,520.84 ' style='stroke-width: 1.07; stroke-linecap: square;' />
+<polyline points='402.82,524.33 402.82,520.84 ' style='stroke-width: 1.07; stroke-linecap: butt;' />
+<polyline points='451.59,524.33 451.59,520.84 ' style='stroke-width: 1.07; stroke-linecap: butt;' />
+<polyline points='500.37,524.33 500.37,520.84 ' style='stroke-width: 1.07; stroke-linecap: butt;' />
+<polyline points='549.14,524.33 549.14,520.84 ' style='stroke-width: 1.07; stroke-linecap: butt;' />
+<polyline points='597.92,524.33 597.92,520.84 ' style='stroke-width: 1.07; stroke-linecap: butt;' />
+<polyline points='646.69,524.33 646.69,520.84 ' style='stroke-width: 1.07; stroke-linecap: butt;' />
+<polyline points='695.47,524.33 695.47,520.84 ' style='stroke-width: 1.07; stroke-linecap: butt;' />
+<text x='402.82' y='534.67' text-anchor='middle' style='font-size: 10.50px; font-family: "Montserrat", sans-serif;' textLength='6.95px' lengthAdjust='spacingAndGlyphs'>0</text>
+<text x='451.59' y='534.67' text-anchor='middle' style='font-size: 10.50px; font-family: "Montserrat", sans-serif;' textLength='12.91px' lengthAdjust='spacingAndGlyphs'>20</text>
+<text x='500.37' y='534.67' text-anchor='middle' style='font-size: 10.50px; font-family: "Montserrat", sans-serif;' textLength='13.89px' lengthAdjust='spacingAndGlyphs'>40</text>
+<text x='549.14' y='534.67' text-anchor='middle' style='font-size: 10.50px; font-family: "Montserrat", sans-serif;' textLength='13.34px' lengthAdjust='spacingAndGlyphs'>60</text>
+<text x='597.92' y='534.67' text-anchor='middle' style='font-size: 10.50px; font-family: "Montserrat", sans-serif;' textLength='13.66px' lengthAdjust='spacingAndGlyphs'>80</text>
+<text x='646.69' y='534.67' text-anchor='middle' style='font-size: 10.50px; font-family: "Montserrat", sans-serif;' textLength='17.70px' lengthAdjust='spacingAndGlyphs'>100</text>
+<text x='695.47' y='534.67' text-anchor='middle' style='font-size: 10.50px; font-family: "Montserrat", sans-serif;' textLength='16.70px' lengthAdjust='spacingAndGlyphs'>120</text>
+<text x='555.00' y='548.64' text-anchor='middle' style='font-size: 12.00px; font-family: "Montserrat", sans-serif;' textLength='223.89px' lengthAdjust='spacingAndGlyphs'>WELLBYs created per $1,000 donated</text>
+<rect x='550.02' y='164.81' width='133.48' height='249.59' style='stroke-width: 0.75;' />
+<text x='555.00' y='175.79' style='font-size: 10.00px; font-family: "Montserrat", sans-serif;' textLength='47.22px' lengthAdjust='spacingAndGlyphs'>Evaluator</text>
+<circle cx='562.67' cy='191.43' r='5.79' style='stroke-width: 0.90; stroke: #2361B7; fill: #2361B7;' />
+<circle cx='562.67' cy='206.77' r='5.79' style='stroke-width: 0.90; stroke: #CD5C5C; fill: #CD5C5C;' />
+<circle cx='562.67' cy='222.12' r='5.79' style='stroke-width: 0.90; stroke: #73937E; fill: #73937E;' />
+<circle cx='562.67' cy='237.46' r='5.79' style='stroke-width: 0.90; stroke: #F4C430; fill: #F4C430;' />
+<text x='577.31' y='194.59' style='font-size: 9.00px; font-family: "Montserrat", sans-serif;' textLength='101.20px' lengthAdjust='spacingAndGlyphs'>Happier Lives Institute</text>
+<text x='577.31' y='209.93' style='font-size: 9.00px; font-family: "Montserrat", sans-serif;' textLength='98.67px' lengthAdjust='spacingAndGlyphs'>Krekel and colleagues</text>
+<text x='577.31' y='225.27' style='font-size: 9.00px; font-family: "Montserrat", sans-serif;' textLength='93.97px' lengthAdjust='spacingAndGlyphs'>Pro Bono Economics</text>
+<text x='577.31' y='240.61' style='font-size: 9.00px; font-family: "Montserrat", sans-serif;' textLength='52.95px' lengthAdjust='spacingAndGlyphs'>State of Life</text>
+<text x='555.00' y='267.07' style='font-size: 10.00px; font-family: "Montserrat", sans-serif;' textLength='85.89px' lengthAdjust='spacingAndGlyphs'>Depth of analysis</text>
+<circle cx='563.50' cy='282.72' r='1.52' style='stroke-width: 0.90; fill: #000000;' />
+<circle cx='563.50' cy='298.06' r='4.60' style='stroke-width: 0.90; fill: #000000;' />
+<circle cx='563.50' cy='314.23' r='6.85' style='stroke-width: 0.90; fill: #000000;' />
+<text x='578.98' y='285.87' style='font-size: 9.00px; font-family: "Montserrat", sans-serif;' textLength='35.17px' lengthAdjust='spacingAndGlyphs'>Shallow</text>
+<text x='578.98' y='301.21' style='font-size: 9.00px; font-family: "Montserrat", sans-serif;' textLength='38.16px' lengthAdjust='spacingAndGlyphs'>Medium</text>
+<text x='578.98' y='317.39' style='font-size: 9.00px; font-family: "Montserrat", sans-serif;' textLength='39.72px' lengthAdjust='spacingAndGlyphs'>In-depth</text>
 </g>
 </g>
 </svg>

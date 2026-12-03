@@ -19,6 +19,7 @@ library(patchwork)
 library(ggtext)
 library(lubridate)
 library(flextable)
+library(googlesheets4)
 
 # get rid of summarise messages
 options(dplyr.summarise.inform = FALSE)
@@ -30,6 +31,10 @@ source("dependencies/functions_basic.R")
 source("dependencies/functions_reporting.R")
 # Custom themes and styles
 source("dependencies/functions_styles.R")
+# For numbers.tex and tables/ (report.tex)
+source("dependencies/functions_tex.R")
+# For report.pdf
+source("dependencies/functions_report.R")
 
 # Get geometric mean
 geom_mean <- function(x, na.rm = TRUE) {

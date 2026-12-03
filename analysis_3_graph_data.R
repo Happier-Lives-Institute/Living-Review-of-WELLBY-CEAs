@@ -15,8 +15,8 @@ living_review_data <- living_review_data %>%
       " <span style='font-size:8.5pt'>[", intervention, "]</span> ", income_label
     ),
     charity_label_living = paste0(
-      charity, " ", income_label,
-      "<br><span style='font-size:10pt'>[", intervention, "]</span>"
+      "<b>", charity, "</b> ", income_label,
+      "<br><span style='font-size:8pt'>[", intervention, "]</span>"
     ),
     WBp1k_label = ifelse(
       WBp1k < 1, paste0(" ", round_c(WBp1k, 2)),

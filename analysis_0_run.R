@@ -2,17 +2,17 @@
 source("dependencies/dependencies.R")
 
 # Load the data and wrangle it
-source("wrangle.R")
+source("analysis_2_wrangle.R")
 
 # Settings for analyses
 my_settings <- data.frame(
   version = c("living_review", "all", "only_add_typical_acts", "other_graphs"),
-  max_x_CpWB = c(12500, 51000, 51000, NA),
-  breaks_x_CpWB = c(2500, 10000, 10000, NA),
-  richtext_x_CpWB = c(7050, 28500, 28500, NA),
-  richtext_y_CpWB = c(9.75, 13.25, 11.25, NA),
+  max_x_CpWB = c(12500, 55000, 55000, NA),
+  breaks_x_CpWB = c(2500, 15000, 15000, NA),
+  richtext_x_CpWB = c(6400, 30000, 30000, NA),
+  richtext_y_CpWB = c(10.25, 14.25, 12.25, NA),
   richtext_x_WBp1k = c(62, 62, 62, NA),
-  richtext_y_WBp1k = c(6, 9, 7, NA),
+  richtext_y_WBp1k = c(7, 10, 8, NA),
   max_x_evaluators_CpWB = c(10000, 40000, 40000, NA),
   breaks_x_evaluators_CpWB = c(2000, 10000, 10000, NA),
   max_x_evaluators_WBp1k = c(120, 120, 120, NA),
@@ -49,8 +49,8 @@ for (i in 1:nrow(my_settings)) {
         "Guide Dogs UK"
       )
     )
-    source("prepare_graph_data.R")
-    source("other_graphs.R")
+    source("analysis_3_graph_data.R")
+    source("analysis_5_other_graphs.R")
     
   } else {
     
@@ -74,9 +74,9 @@ for (i in 1:nrow(my_settings)) {
       )
     }
     
-    source("prepare_graph_data.R")
-    source("graphs.R")
-    source("tables.R")
+    source("analysis_3_graph_data.R")
+    source("analysis_4_graphs.R")
+    source("analysis_6_table.R")
     
     # Number of CEAs
     print(nrow(living_review_data))
@@ -92,6 +92,9 @@ for (i in 1:nrow(my_settings)) {
       group_by(country_income_simple) %>%
       summarise(n = n()) %>%
       arrange(desc(n)) %>% print()
+
+    # numbers.tex and Table 1 for report.tex
+    if(current_settings$version == "living_review") source("analysis_7_report.R")
   }
 }
 
@@ -101,3 +104,11 @@ for (svg_path in list.files("graphs", pattern = "\\.svg$", recursive = TRUE, ful
   writeChar(gsub('font-family: "Montserrat";', 'font-family: "Montserrat", sans-serif;', svg, fixed = TRUE),
             svg_path, eos = NULL)
 }
+
+# Figures for report.tex: the PNG for the PDF, the SVG for the website
+for (f in c("double", "comparison_double", "evaluators_double")) {
+  file.copy(file.path("graphs", "living_review", paste0(f, c(".png", ".svg"))), file.path("report", "figures"), overwrite = TRUE)
+}
+
+# Overleaf builds its own copy
+build_report_pdf()
