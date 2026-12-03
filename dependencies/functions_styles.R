@@ -151,9 +151,17 @@ svg_link_bold_labels <- function(svg_path, charity, url) {
       runs$x1[i], runs$y[i] + runs$size[i] * 0.13,
       runs$size[i] * 0.06
     )
+    # An SVG link only reacts where something is painted, so without this box the
+    # hover drops out in every gap between the words and the label flickers
+    hit <- sprintf(
+      "<rect class='hli-link-hit' x='%.2f' y='%.2f' width='%.2f' height='%.2f' />",
+      runs$x0[i], runs$y[i] - runs$size[i] * 0.95,
+      runs$x1[i] - runs$x0[i], runs$size[i] * 1.25
+    )
     svg_string <- paste0(
       str_sub(svg_string, 1, runs$start[i] - 1),
       "<a xlink:href=\"", runs$url[i], "\" target=\"_blank\">",
+      hit,
       str_sub(svg_string, runs$start[i], runs$end[i]),
       underline,
       "</a>",
@@ -178,6 +186,11 @@ svg_link_bold_labels <- function(svg_path, charity, url) {
     }
     .svglite a:hover line.hli-link-underline {
       stroke: darkblue;
+    }
+    .svglite a rect.hli-link-hit {
+      fill: transparent;
+      stroke: none;
+      cursor: pointer;
     }
 "
 

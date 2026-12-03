@@ -2,10 +2,6 @@
 # Summary table ----
 #~############################################################################~#
 
-# Output directory
-graph_dir <- file.path("graphs", current_settings$version)
-dir.create(graph_dir, showWarnings = FALSE, recursive = TRUE)
-
 # Flatten possible list-columns (duration and others arrive as list-columns
 # because their type differs across the three source sheets) to a single
 # displayable string per row.

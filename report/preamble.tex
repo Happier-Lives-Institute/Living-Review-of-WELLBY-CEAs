@@ -43,18 +43,33 @@
 
 % Colours ----------------------------------------------------------------
 % The three HLI kit tokens this uses, from the website's Elementor globals:
-% blue for sections and links, dark blue for lower headings, ink for body text.
+% blue for sections, dark blue for lower headings, ink for body text.
 % Captions and notes take the body colour.
 
 \definecolor{hliblue}{HTML}{1C5FB8}
 \definecolor{hlidark}{HTML}{11396F}
 \definecolor{hliink}{HTML}{07172C}
 
+% Google Docs' link blue
+\definecolor{gdoclink}{HTML}{1155CC}
+
 % Blue is for the citations, which all point outward. Internal links are the
 % contents page and the cross-references, and colouring those turns most of a
 % page blue for no gain.
 \hypersetup{colorlinks=true, allbordercolors=white,
-            linkcolor=hliink, urlcolor=hliblue, citecolor=hliblue}
+            linkcolor=hliink, urlcolor=gdoclink, citecolor=gdoclink}
+
+% Links underlined as in Google Docs. \href's text breaks at spaces; \url's
+% underline goes one character at a time so long URLs still break anywhere (xurl).
+\usepackage[normalem]{ulem}
+\setlength{\ULdepth}{0.22em}
+\renewcommand{\ULthickness}{0.04em}
+\usepackage{letltxmacro}
+\LetLtxMacro{\HLIhref}{\href}
+\DeclareRobustCommand{\href}[2]{\HLIhref{#1}{\uline{#2}}}
+\ExplSyntaxOn
+\cs_set:Npn \Hurl #1 { \str_map_inline:nn {#1} { \mbox{\uline{##1}} \allowbreak } }
+\ExplSyntaxOff
 
 % Headings ---------------------------------------------------------------
 

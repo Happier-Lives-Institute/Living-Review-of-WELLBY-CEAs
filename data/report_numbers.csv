@@ -13,6 +13,7 @@ main,best_to_average_multiplier,1000,illustration: roughly the most to least cos
 main,income_doubling_ls_increase,0.2,"Clark et al. (2018), Chapter 2; Frijters and Krekel (2021), Table 2.2"
 Action for Happiness,ls_increase,1,Krekel et al. (2021)
 Action for Happiness,cost_per_participant,80,Krekel et al. (2021)
+Action for Happiness,follow_up,two-month,Krekel et al. (2021)
 Royal Voluntary Service,study_n,"4,033",Krekel et al. (2024)
 Royal Voluntary Service,ls_increase,0.21,Krekel et al. (2024)
 Royal Voluntary Service,programme_cost_millions,3.1,Krekel et al. (2024)
@@ -21,6 +22,8 @@ Restoration Trust: Human Henge,participants,20,Heaslip & Darvill (2017); Drysdal
 Restoration Trust: Human Henge,ls_increase,0.68,Heaslip & Darvill (2017); Drysdale (2018); Frijters & Krekel (2021)
 Restoration Trust: Human Henge,total_wellbys,13.6,Heaslip & Darvill (2017); Drysdale (2018); Frijters & Krekel (2021)
 Restoration Trust: Human Henge,programme_cost,"38,830",Heaslip & Darvill (2017); Drysdale (2018); Frijters & Krekel (2021)
+Restoration Trust: Human Henge,sessions,ten,Heaslip & Darvill (2017); Drysdale (2018); Frijters & Krekel (2021)
+Restoration Trust: Human Henge,session_length,three-hour,Heaslip & Darvill (2017); Drysdale (2018); Frijters & Krekel (2021)
 Tearfund,participants_n,"8,333",State of Life (2024)
 Tearfund,non_participants_n,"3,120",State of Life (2024)
 Tearfund,waitlist_n,"3,861",State of Life (2024)
@@ -33,6 +36,7 @@ Tearfund,direct_cost,$695,State of Life (2024)
 Tearfund,volunteer_time_value,$895,State of Life (2024)
 Tearfund,indirect_cost,"$4,050",State of Life (2024)
 Tearfund,spillover_non_participants,"4,348",State of Life (2024)
+Tearfund,survey_groups,three,State of Life (2024)
 Parkrun,dataset_n,"60,000",State of Life (2021)
 Parkrun,longitudinal_n,567,State of Life (2021)
 Parkrun,runs,"8,590,393",State of Life (2021)
@@ -45,6 +49,8 @@ Power2 Rediscovery,ls_increase,1.15,"Pro Bono Economics (Gomez & Rahanaz, 2025)"
 Power2 Rediscovery,beneficiaries,146,"Pro Bono Economics (Gomez & Rahanaz, 2025)"
 Power2 Rediscovery,total_wellbys,167.90,"Pro Bono Economics (Gomez & Rahanaz, 2025)"
 Power2 Rediscovery,programme_cost,"181,770","Pro Bono Economics (Gomez & Rahanaz, 2025)"
+Power2 Rediscovery,course_length,ten-week,"Pro Bono Economics (Gomez & Rahanaz, 2025)"
+Power2 Rediscovery,effect_duration,one year,"Pro Bono Economics (Gomez & Rahanaz, 2025)"
 Free2B,session_minutes_min,30,"Pro Bono Economics (Rodriguez, 2025); Cheng and Humphrey (2025)"
 Free2B,session_minutes_max,60,"Pro Bono Economics (Rodriguez, 2025); Cheng and Humphrey (2025)"
 Free2B,study_participants,55,"Pro Bono Economics (Rodriguez, 2025); Cheng and Humphrey (2025)"
@@ -54,6 +60,10 @@ Free2B,engagement_factor,0.17,"Pro Bono Economics (Rodriguez, 2025); Cheng and H
 Free2B,beneficiaries,26,"Pro Bono Economics (Rodriguez, 2025); Cheng and Humphrey (2025)"
 Free2B,total_wellbys,4.24,"Pro Bono Economics (Rodriguez, 2025); Cheng and Humphrey (2025)"
 Free2B,programme_cost,"17,900","Pro Bono Economics (Rodriguez, 2025); Cheng and Humphrey (2025)"
+Free2B,sessions_min,six,"Pro Bono Economics (Rodriguez, 2025); Cheng and Humphrey (2025)"
+Free2B,sessions_max,ten,"Pro Bono Economics (Rodriguez, 2025); Cheng and Humphrey (2025)"
+Free2B,effect_duration,one year,"Pro Bono Economics (Rodriguez, 2025); Cheng and Humphrey (2025)"
+Free2B,engagement_checkpoint,nine months,"Pro Bono Economics (Rodriguez, 2025); Cheng and Humphrey (2025)"
 Walking with the Wounded Head Start,sessions_min,12,"Pro Bono Economics (Mitra, 2022)"
 Walking with the Wounded Head Start,sessions_max,18,"Pro Bono Economics (Mitra, 2022)"
 Walking with the Wounded Head Start,ls_increase,1.33,"Pro Bono Economics (Mitra, 2022)"
@@ -61,18 +71,24 @@ Walking with the Wounded Head Start,cost_per_person,"1,782","Pro Bono Economics 
 Walking with the Wounded Employment,support_days,30,"Pro Bono Economics (Mitra, 2022)"
 Walking with the Wounded Employment,ls_increase,0.42,"Pro Bono Economics (Mitra, 2022)"
 Walking with the Wounded Employment,cost_per_person,"1,882","Pro Bono Economics (Mitra, 2022)"
+Walking with the Wounded,effect_duration,one-year,Happier Lives Institute assumption
+Walking with the Wounded,programmes,two,"Pro Bono Economics (Mitra, 2022)"
 Football Beyond Borders,study_participants,153,"Pro Bono Economics (Franklin, 2024); Cheng & Humphrey (2025)"
 Football Beyond Borders,swemwbs_increase,2.4,"Pro Bono Economics (Franklin, 2024); Cheng & Humphrey (2025)"
 Football Beyond Borders,ls_increase,0.15,"Pro Bono Economics (Franklin, 2024); Cheng & Humphrey (2025)"
 Football Beyond Borders,beneficiaries,"2,401","Pro Bono Economics (Franklin, 2024); Cheng & Humphrey (2025)"
 Football Beyond Borders,total_wellbys,360,"Pro Bono Economics (Franklin, 2024); Cheng & Humphrey (2025)"
 Football Beyond Borders,programme_cost_millions,2.5,"Pro Bono Economics (Franklin, 2024); Cheng & Humphrey (2025)"
+Football Beyond Borders,effect_duration,one year,"Pro Bono Economics (Franklin, 2024); Cheng & Humphrey (2025)"
 Mandem Meetups,ls_increase,1.3,"Pro Bono Economics (Franklin, 2025)"
 Mandem Meetups,cost_per_participant,$200,"Pro Bono Economics (Franklin, 2025)"
+Mandem Meetups,effect_duration,one year,"Pro Bono Economics (Franklin, 2025)"
 Safe Soulmates,ls_increase,2.4,"Pro Bono Economics (Kenley, 2026)"
 Safe Soulmates,cost_per_participant,"$2,187.50","Pro Bono Economics (Kenley, 2026)"
+Safe Soulmates,effect_duration,one year,"Pro Bono Economics (Kenley, 2026)"
 Factory International Schools Programme,ls_increase,0.6,"Pro Bono Economics (Rahanaz, 2025)"
 Factory International Schools Programme,cost_per_participant,"$1,642.50","Pro Bono Economics (Rahanaz, 2025)"
+Factory International Schools Programme,effect_duration,one year,"Pro Bono Economics (Rahanaz, 2025)"
 The Wave Project,total_wellbys,0.24,"Pro Bono Economics (MacLennan & Franklin, 2025); volunteer benefit from Krekel et al. (2024)"
 The Wave Project,ls_increase,0.78,"Pro Bono Economics (MacLennan & Franklin, 2025); volunteer benefit from Krekel et al. (2024)"
 The Wave Project,duration_months,3,"Pro Bono Economics (MacLennan & Franklin, 2025); volunteer benefit from Krekel et al. (2024)"
@@ -80,14 +96,26 @@ The Wave Project,participant_wellbys,0.20,"Pro Bono Economics (MacLennan & Frank
 The Wave Project,volunteer_wellbys,0.20,"Pro Bono Economics (MacLennan & Franklin, 2025); volunteer benefit from Krekel et al. (2024)"
 The Wave Project,optimism_adjustment,0.60,"Pro Bono Economics (MacLennan & Franklin, 2025); volunteer benefit from Krekel et al. (2024)"
 The Wave Project,cost_per_participant,"$1,076.25","Pro Bono Economics (MacLennan & Franklin, 2025); volunteer benefit from Krekel et al. (2024)"
+The Wave Project,course_length,six weeks,"Pro Bono Economics (MacLennan & Franklin, 2025); volunteer benefit from Krekel et al. (2024)"
 Get Out Get Active,ls_increase,0.43,"Pro Bono Economics (MacLennan & Franklin, 2025)"
 Get Out Get Active,duration_months,6.6,"Pro Bono Economics (MacLennan & Franklin, 2025)"
 Get Out Get Active,cost_per_participant,"$1,240.19","Pro Bono Economics (MacLennan & Franklin, 2025)"
-psychotherapy,rcts,84,McGuire et al. (2024b)
-Friendship Bench,wellbys_per_person,0.80,McGuire et al. (2024b)
-Friendship Bench,cost_per_person,$16.5,McGuire et al. (2024b)
-StrongMinds,wellbys_per_person,1.80,McGuire et al. (2024b)
-StrongMinds,cost_per_person,$44.56,McGuire et al. (2024b)
+psychotherapy,rcts,84,McGuire (2026a)
+Friendship Bench,wellbys_per_person,0.35,McGuire (2026a)
+Friendship Bench,cost_per_person,$12.26,McGuire (2026a)
+Friendship Bench,household_spillover,6%,McGuire (2026a)
+Friendship Bench,previous_household_spillover,16%,McGuire et al. (2024b)
+StrongMinds,wellbys_per_person,1.14,McGuire (2026b)
+StrongMinds,cost_per_person,$16.29,McGuire (2026b)
+StrongMinds,household_spillover,6%,McGuire (2026b)
+StrongMinds,evidence_sources,three,McGuire (2026b)
+Kaya Guides,rct_studies,3,Steeley et al. (2026)
+Kaya Guides,rct_wellbys,1.33,Steeley et al. (2026)
+Kaya Guides,me_participants,"2,341",Steeley et al. (2026)
+Kaya Guides,me_wellbys,0.89,Steeley et al. (2026)
+Kaya Guides,wellbys_per_person,1.11,Steeley et al. (2026)
+Kaya Guides,projected_cost_per_participant,$13.73,Steeley et al. (2026)
+Kaya Guides,estimation_methods,two,Steeley et al. (2026)
 GiveDirectly,cash_transfer_rcts,45,"McGuire et al. (2022a, 2022b)"
 GiveDirectly,lump_sum_studies,12,"McGuire et al. (2022a, 2022b)"
 GiveDirectly,lump_sum_n,"24,027","McGuire et al. (2022a, 2022b)"
@@ -98,9 +126,12 @@ GiveDirectly,household_spillover,86%,"McGuire et al. (2022a, 2022b)"
 GiveDirectly,household_members,3.93,"McGuire et al. (2022a, 2022b)"
 GiveDirectly,total_wellbys,9.22,"McGuire et al. (2022a, 2022b)"
 GiveDirectly,transfer_cost,"$1,221","McGuire et al. (2022a, 2022b)"
-GiveDirectly,psychotherapy_cost_min,$17,"McGuire et al. (2022a, 2022b)"
-GiveDirectly,psychotherapy_cost_max,$45,"McGuire et al. (2022a, 2022b)"
+GiveDirectly,household_studies,nine,"McGuire et al. (2022a, 2022b)"
 Taimaka,cost_per_child,$87,McGuire et al. (2024c)
+Taimaka,evidence_areas,three,McGuire et al. (2024c)
+Taimaka,estimates,four,McGuire et al. (2024c)
 Fortify Health,cost_per_person_year,$0.03,McGuire et al. (2024d)
 Fortify Health,ls_increase_per_year,0.02,McGuire et al. (2024d)
+Fortify Health,anaemia_prevalence,half,McGuire et al. (2024d)
 Shamiri,meta_analysis_n,"2,582",McGuire et al. (2026)
+Shamiri,sessions,four,McGuire et al. (2026)

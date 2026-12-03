@@ -31,6 +31,8 @@ source("dependencies/functions_basic.R")
 source("dependencies/functions_reporting.R")
 # Custom themes and styles
 source("dependencies/functions_styles.R")
+# Font, sizes, colours and legend shared by every chart
+source("dependencies/chart_style.R")
 # For numbers.tex and tables/ (report.tex)
 source("dependencies/functions_tex.R")
 # For report.pdf
@@ -42,7 +44,7 @@ geom_mean <- function(x, na.rm = TRUE) {
   exp(mean(log(x), na.rm = na.rm))
 }
 
-# pull a variable for the comparison group matching a (fixed) name pattern
-cmp <- function(pattern, var) {
-  data_comparison %>% filter(grepl(pattern, charity, fixed = TRUE)) %>% pull({{ var }})
+# pull a variable for a comparison group, by its role (data_comparison$group)
+cmp <- function(role, var) {
+  data_comparison %>% filter(group == role) %>% pull({{ var }})
 }

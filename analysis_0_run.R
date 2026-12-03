@@ -4,28 +4,17 @@ source("dependencies/dependencies.R")
 # Load the data and wrangle it
 source("analysis_2_wrangle.R")
 
-# Settings for analyses
+# Versions of the analyses; their plot settings are worked out from the data in
+# analysis_3_graph_data.R
 my_settings <- data.frame(
-  version = c("living_review", "all", "only_add_typical_acts", "other_graphs"),
-  max_x_CpWB = c(12500, 55000, 55000, NA),
-  breaks_x_CpWB = c(2500, 15000, 15000, NA),
-  richtext_x_CpWB = c(6400, 30000, 30000, NA),
-  richtext_y_CpWB = c(10.25, 14.25, 12.25, NA),
-  richtext_x_WBp1k = c(62, 62, 62, NA),
-  richtext_y_WBp1k = c(7, 10, 8, NA),
-  max_x_evaluators_CpWB = c(10000, 40000, 40000, NA),
-  breaks_x_evaluators_CpWB = c(2000, 10000, 10000, NA),
-  max_x_evaluators_WBp1k = c(120, 120, 120, NA),
-  breaks_x_evaluators_WBp1k = c(20, 20, 20, NA),
-  comparison_height = c(3*300, 4*300, 4*300, NA)
+  version = c("living_review", "all", "only_add_typical_acts", "other_graphs")
 )
 
-# Evaluator colours
-evaluator_colours <- c(
-  "State of Life"             = "#F4C430"
-  , "Krekel and colleagues"   = "#CD5C5C"
-  , "Pro Bono Economics"      = "#73937e"
-  , "Happier Lives Institute" = "#2361b7"
+# Everyday giving, for comparison: the WHR chapter's BOTECs of typical acts
+typical_acts <- c(
+  "Hypothetical homeless charity (1)",
+  "Hypothetical homeless charity (2)",
+  "Guide Dogs UK"
 )
 
 # Do we want svgs to have the same ratio
@@ -43,11 +32,7 @@ for (i in 1:nrow(my_settings)) {
   if(current_settings$version == "other_graphs") {
     
     living_review_data <- living_review_data_temp %>% filter(
-      publication_status == "Published" | charity %in% c(
-        "Hypothetical homeless charity (1)",
-        "Hypothetical homeless charity (2)",
-        "Guide Dogs UK"
-      )
+      publication_status == "Published" | charity %in% typical_acts
     )
     source("analysis_3_graph_data.R")
     source("analysis_5_other_graphs.R")
@@ -66,11 +51,7 @@ for (i in 1:nrow(my_settings)) {
     
     if(current_settings$version == "only_add_typical_acts") {
       living_review_data <- living_review_data_temp %>% filter(
-        publication_status == "Published" | charity %in% c(
-          "Hypothetical homeless charity (1)",
-          "Hypothetical homeless charity (2)",
-          "Guide Dogs UK"
-        )
+        publication_status == "Published" | charity %in% typical_acts
       )
     }
     

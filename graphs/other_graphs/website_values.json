@@ -1,0 +1,13 @@
+{
+  "n_charities": 28,
+  "most_charity": "Pure Earth (Ghana)",
+  "least_charity": "Football Beyond Borders",
+  "ratio_top5_vs_uk": "82",
+  "ratio_most_vs_least": "916",
+  "ratio_most_vs_botecs": "3,222",
+  "ratio_most_vs_guide_dogs": "4,298",
+  "botecs_cpwb": "$30,564",
+  "guide_dogs_cpwb": "$40,767",
+  "homeless_housing_cpwb": "$35,028",
+  "homeless_cash_cpwb": "$19,994"
+}

@@ -18,7 +18,8 @@ fmt_WBp1k <- function(x) ifelse(x < 1, round_c(x, 2), round_c(x, 1))
 ## Numbers ----
 #~=======================================================~=
 
-n_by_evaluator <- living_review_data %>% count(evaluator) %>% deframe()
+# Zero, not an error, for an evaluator with no charity in the sample
+n_of_evaluator <- function(ev) sum(living_review_data$evaluator == ev, na.rm = TRUE)
 
 # The prose puts the name in brackets: "Pure Earth (Ghana)" would nest them
 unbracket <- function(x) sub(" \\((.*)\\)$", ", \\1", x)
@@ -53,14 +54,26 @@ worked <- list(
   freeTwoBReduction          = paste0(round((1 - q("Free2B", "engagement_factor")) * 100), "%")
 )
 
+# GiveDirectly against psychotherapy: the range across the two psychotherapy charities,
+# their cost per person and how many times GiveDirectly's WELLBYs per $1,000 they give
+psy_cost  <- c(q("Friendship Bench", "cost_per_person"), q("StrongMinds", "cost_per_person"))
+wbp1k_of  <- function(name) living_review_data$WBp1k[living_review_data$charity == name]
+psy_times <- c(wbp1k_of("Friendship Bench"), wbp1k_of("StrongMinds")) / wbp1k_of("GiveDirectly")
+worked <- c(worked, list(
+  giveDirectlyPsychotherapyCostMin  = scales::dollar(min(psy_cost), accuracy = 0.01),
+  giveDirectlyPsychotherapyCostMax  = scales::dollar(max(psy_cost), accuracy = 0.01),
+  giveDirectlyPsychotherapyTimesMin = round(min(psy_times)),
+  giveDirectlyPsychotherapyTimesMax = round(max(psy_times))
+))
+
 write_tex_macros(c(quoted, sheet_cpwb, worked, list(
   nCEAs           = nrow(living_review_data),
   nEvaluators     = n_distinct(living_review_data$evaluator),
   nEvaluatorsWord = num_word(n_distinct(living_review_data$evaluator)),
-  nHLI            = n_by_evaluator[["Happier Lives Institute"]],
-  nSoL            = n_by_evaluator[["State of Life"]],
-  nPBE            = n_by_evaluator[["Pro Bono Economics"]],
-  nKrekel         = n_by_evaluator[["Krekel and colleagues"]],
+  nHLI            = n_of_evaluator("Happier Lives Institute"),
+  nSoL            = n_of_evaluator("State of Life"),
+  nPBE            = n_of_evaluator("Pro Bono Economics"),
+  nKrekel         = n_of_evaluator("Krekel and colleagues"),
   mostCharity     = unbracket(most_cost_effective_charity),
   mostCpWB        = scales::dollar(most_cost_effective_row$CpWB, accuracy = 0.01),
   mostWBpk        = fmt_WBp1k(most_cost_effective_row$WBp1k),
